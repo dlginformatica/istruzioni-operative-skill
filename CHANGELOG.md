@@ -1,0 +1,28 @@
+# Changelog
+
+## 7.2 — 4 dicembre 2026
+
+Prima versione pubblicata in questo repository.
+
+- I moduli del riferimento integrale stanno solo nella skill: nel Progetto non va caricato altro.
+- Caricamento dinamico: moduli base 01, 02, 03, 05 e 06 all'inizio di ogni thread; moduli 04, 07, 08, 09, 10, 11 e 12 al ricorrere della loro condizione.
+- Aggiunto il file `VERSION` e il controllo di coerenza fra la versione della skill e quella del nucleo.
+- Testo dei moduli invariato rispetto al corpus v.6.4.
+
+## Versioni precedenti, non pubblicate qui
+
+- 7.1: lettura integrale di tutti i moduli all'inizio di ogni thread; moduli disponibili sia come file del progetto sia nella skill.
+- 7.0: prima divisione del corpus v.6.4 in nucleo e riferimento, per il limite di 16.000 caratteri delle istruzioni dei Progetti Claude.
+
+## 8.0 — 4 dicembre 2026
+
+- Dettaglio operativo delle regole R0–R24, R26, R27, R28, R31 e dei pacchetti P1, P3–P7 recuperato dal corpus esteso v.4.0; cinque voci della v.1.2 come sotto-regole (R3.4.1, R5.6, R9.17, R19.6, R23.6) e otto come note tecniche (modulo 13).
+- Nuove regole R51 (cartella di ingresso dei materiali) e R52 (preventivo dei token delle istruzioni); nuovo pacchetto P8 (manualistica tecnica).
+- Nuovi moduli 13 e 14; nuovo script `scripts/conta_token.py`; tabella dei pesi in `SKILL.md`.
+- Il testo delle regole della v.6.4 non è stato modificato.
+
+## 8.1 — 4 dicembre 2026
+
+- Dettaglio operativo delle regole attive da L2 (R0–R5, R8, R10, R12, R13, R51; R14, R15, R16, R20, R24, R26) spostato dai moduli base 02 e 03 ai nuovi moduli a condizione 15 e 16, senza modifiche al testo.
+- `scripts/conta_token.py`: i livelli L2 e L3 aggiungono i moduli 15 e 16.
+- Tabella dei pesi e profili di caricamento di `SKILL.md` rigenerati.
