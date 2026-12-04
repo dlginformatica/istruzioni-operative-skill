@@ -1,6 +1,6 @@
-<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.1. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8. -->
+<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8. -->
 
-# RIFERIMENTO INTEGRALE v.8.1 — INDICE DEI MODULI
+# RIFERIMENTO INTEGRALE v.8.2 — INDICE DEI MODULI
 
 Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, diviso in moduli a caricamento dinamico, e dalla v.8.0 vi aggiunge il dettaglio operativo recuperato dal corpus esteso v.4.0 e dalla v.1.2 (sezioni «dettaglio operativo» dei moduli 02, 03, 04 e 10, modulo 13). Il nucleo incollato nelle istruzioni del progetto rinvia ai moduli con il segno «→ NN».
 
@@ -8,7 +8,7 @@ Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, di
 |---|---|
 | `00_indice-e-tabella-sinottica.md` | Indice dei moduli e tabella sinottica |
 | `01_premessa-execution-core-r29-r30.md` | Premessa, default operativi, Execution Core, R29, R30 |
-| `02_governance-workflow-r0-r13.md` | Governance R0–R10 e workflow R11–R13; dettaglio operativo di R6, R7, R9; R52 preventivo dei token |
+| `02_governance-workflow-r0-r13.md` | Governance R0–R10 e workflow R11–R13; dettaglio operativo di R5, R6, R7, R8, R9; R52 preventivo dei token |
 | `03_revisione-integrita-forma-skill-r14-r24-r26-r31.md` | Revisione R14–R16, integrità R17–R19, forma e memoria R20–R23, skill R24, R26, R31; dettaglio operativo di R17–R19, R21–R23, R31 e tavola dei registri |
 | `04_sistema-editoriale-self-containment-ocr-r25-r27-r28.md` | Sistema editoriale R25, self-containment R27, verifica OCR R28; dettaglio operativo R27 e R28 |
 | `05_ragionamento-agentico-r32-r35.md` | Ragionamento agentico R32–R35 |
@@ -21,7 +21,7 @@ Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, di
 | `12_integrazioni-core-e-note-migrazione.md` | Integrazioni dal corpus core v.6.4 e note di migrazione |
 | `13_note-tecniche-v1.2.md` | Note tecniche recuperate dalla v.1.2 (NT-1…NT-8) |
 | `14_testo-storico-v4.0-r29-r30.md` | Testo storico v.4.0 di premessa, default operativi, R29, R30 e clausole finali (non prevale sul testo in vigore) |
-| `15_dettaglio-governance-workflow-l2.md` | Dettaglio operativo di R0–R5, R8, R10, R12, R13, R51 (regole attive da L2; dalla v.8.1 fuori dai moduli base) |
+| `15_dettaglio-governance-workflow-l2.md` | Dettaglio operativo di R0–R4, R10, R12, R13, R51 (regole attive da L2; dalla v.8.1 fuori dai moduli base) |
 | `16_dettaglio-revisione-forma-skill-l2.md` | Dettaglio operativo di R14, R15, R16, R20, R24, R26 (regole attive da L2; dalla v.8.1 fuori dai moduli base) |
 
 ---

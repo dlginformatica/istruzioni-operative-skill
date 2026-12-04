@@ -1,4 +1,4 @@
-<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.1. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
+<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
 
 ## Pacchetto P3 nella formulazione del corpus core v.6.4
 
@@ -43,3 +43,7 @@ Documento v.6.1: core v.6.0 hand-authored dell'utente con aggiornamento di versi
 ## Nota di migrazione v.8.0 → v.8.1
 
 La v.8.1 non cambia il testo di alcuna regola. Sposta dai moduli base ai nuovi moduli a condizione 15 e 16 il dettaglio operativo delle regole che si applicano da L2 (R0–R5, R8, R10, R12, R13, R51; R14, R15, R16, R20, R24, R26), per riportare il peso dei componenti letti a ogni thread sotto il parametro `contesto_allarme_kb`. Il dettaglio delle regole attive a ogni livello o da L1 (R6, R7, R9, R52; R17, R18, R19, R21, R22, R23, R31) resta nei moduli base 02 e 03. Decisione dell'utente del 4 dicembre 2026.
+
+## Nota di migrazione v.8.1 → v.8.2
+
+La v.8.2 non cambia il testo di alcuna regola. Riporta nel modulo base 02 il dettaglio operativo di R5 (quality gate) e di R8 (continuità tra sessioni), che la v.8.1 aveva collocato nel modulo a condizione 15; il dettaglio di R20 resta nel modulo a condizione 16. Il modulo 15 contiene ora il dettaglio di R0, R1, R2, R3, R4, R10, R12, R13, R51. Chi ha installato la skill v.8.1 sostituisce l'intera cartella della skill e il nucleo del progetto. Decisione dell'utente del 4 dicembre 2026.
