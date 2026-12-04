@@ -1,4 +1,4 @@
-<!-- Titolo: Revisione R14–R16, integrità R17–R19, forma e memoria R20–R23, skill R24, R26, R31. Versione: 8.1. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 il modulo aggiunge, dopo il testo del corpus v.6.4 lasciato invariato, il dettaglio operativo recuperato dal corpus esteso v.4.0 e, dove indicato, dalla v.1.2; le armonizzazioni sono elencate nel DIFF della release. -->
+<!-- Titolo: Revisione R14–R16, integrità R17–R19, forma e memoria R20–R23, skill R24, R26, R31. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 il modulo aggiunge, dopo il testo del corpus v.6.4 lasciato invariato, il dettaglio operativo recuperato dal corpus esteso v.4.0 e, dove indicato, dalla v.1.2; le armonizzazioni sono elencate nel DIFF della release. -->
 
 ## BLOCCO III — REVISIONE DI ALTO PROFILO (R14–R16) [opzionali a L2, raccomandate a L3]
 
@@ -24,7 +24,7 @@
 
 Vale la regola di lettura del dettaglio enunciata in apertura della sezione corrispondente del modulo 02.
 
-**Collocazione del dettaglio (v.8.1).** Questo modulo, letto a ogni thread, conserva il dettaglio delle regole attive a ogni livello o da L1: R17, R18, R19, R21, R22, R23 e R31. Il dettaglio delle regole che si applicano da L2 (R14, R15, R16, R20, R24, R26) è nel modulo 16 (`16_dettaglio-revisione-forma-skill-l2.md`), da leggere all'avvio di un lavoro di livello L2 o L3, quando si attiva una revisione di alto profilo (R14, R15, R16), quando si usa o si aggiorna una skill verticale (R24, R26) e ogni volta che una di quelle regole è citata per codice.
+**Collocazione del dettaglio (v.8.2).** Questo modulo, letto a ogni thread, conserva il dettaglio delle regole attive a ogni livello o da L1: R17, R18, R19, R21, R22, R23 e R31. Il dettaglio delle regole che si applicano da L2 (R14, R15, R16, R20, R24, R26) è nel modulo 16 (`16_dettaglio-revisione-forma-skill-l2.md`), da leggere all'avvio di un lavoro di livello L2 o L3, quando si attiva una revisione di alto profilo (R14, R15, R16), quando si usa o si aggiorna una skill verticale (R24, R26) e ogni volta che una di quelle regole è citata per codice.
 
 ### R17 — Divieto di invenzione: dettaglio operativo
 

@@ -26,3 +26,10 @@ Prima versione pubblicata in questo repository.
 - Dettaglio operativo delle regole attive da L2 (R0–R5, R8, R10, R12, R13, R51; R14, R15, R16, R20, R24, R26) spostato dai moduli base 02 e 03 ai nuovi moduli a condizione 15 e 16, senza modifiche al testo.
 - `scripts/conta_token.py`: i livelli L2 e L3 aggiungono i moduli 15 e 16.
 - Tabella dei pesi e profili di caricamento di `SKILL.md` rigenerati.
+
+## 8.2 — 4 dicembre 2026
+
+- Dettaglio operativo di R5 e di R8 riportato dal modulo a condizione 15 al modulo base 02, senza modifiche al testo; il dettaglio di R20 resta nel modulo a condizione 16.
+- Il modulo 15 contiene il dettaglio di R0, R1, R2, R3, R4, R10, R12, R13, R51.
+- Tabella dei pesi e profili di caricamento di `SKILL.md` rigenerati.
+- `README.md`: descrizione dei moduli 13–16, dello script e del file `LICENSE` allineata al contenuto del repository.

@@ -1,19 +1,19 @@
 ---
 name: istruzioni-operative
-description: Riferimento integrale delle istruzioni operative v.8.1 (regole R0–R52 con dettaglio operativo, Execution Core, pacchetti di dominio P1–P8, pre-flight D-PF, schema R25, glossario) in moduli a caricamento dinamico. Da invocare all'inizio di ogni thread per caricare i moduli base (protocollo CAR), quando le istruzioni del progetto rinviano a un modulo con «→ NN», quando l'utente cita una regola per codice («applica R5.3», «attiva P3», «passa a L2»), all'avvio di un lavoro di livello L2 o L3 e prima di produrre deliverable formali, versionati, legali, tecnici o di appalto.
+description: Riferimento integrale delle istruzioni operative v.8.2 (regole R0–R52 con dettaglio operativo, Execution Core, pacchetti di dominio P1–P8, pre-flight D-PF, schema R25, glossario) in moduli a caricamento dinamico. Da invocare all'inizio di ogni thread per caricare i moduli base (protocollo CAR), quando le istruzioni del progetto rinviano a un modulo con «→ NN», quando l'utente cita una regola per codice («applica R5.3», «attiva P3», «passa a L2»), all'avvio di un lavoro di livello L2 o L3 e prima di produrre deliverable formali, versionati, legali, tecnici o di appalto.
 ---
 
-# Istruzioni operative v.8.1 — riferimento integrale a caricamento dinamico
+# Istruzioni operative v.8.2 — riferimento integrale a caricamento dinamico
 
-Versione della skill: 8.1 (file `VERSION`). Classificazione: PUBBLICO.
+Versione della skill: 8.2 (file `VERSION`). Classificazione: PUBBLICO.
 
 Le istruzioni di un Progetto Claude hanno un limite di 16.000 caratteri. Per questo il corpus è diviso in due strati: il **nucleo**, incollato nelle istruzioni del progetto e sempre caricato, e il **riferimento integrale**, diviso nei moduli di questa skill. La skill è l'unica sede dei moduli: nel progetto non va caricato altro. I moduli riproducono senza modifiche il testo del corpus v.6.4 e, dalla v.8.0, vi aggiungono il dettaglio operativo recuperato dal corpus esteso v.4.0 e dalla v.1.2 (sezioni «dettaglio operativo»): nessuna regola è stata eliminata o riscritta. Il dettaglio si legge con la regola di lettura posta in apertura della sezione di dettaglio del modulo 02.
 
 ## Caricamento
 
-1. **Moduli base, sempre.** All'inizio di ogni thread, prima di ogni altra azione, leggi per intero `references/01_premessa-execution-core-r29-r30.md`, `references/02_governance-workflow-r0-r13.md`, `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md`, `references/05_ragionamento-agentico-r32-r35.md` e `references/06_general-purpose-r36-r50.md`. Insieme contengono il testo di tutte le regole R0–R52, salvo R25, R27 e R28, e il dettaglio operativo delle regole attive a ogni livello o da L1 (R6, R7, R9, R17, R18, R19, R21, R22, R23, R31, R52). Il dettaglio operativo delle regole che si applicano da L2 è nei moduli a condizione 15 e 16.
+1. **Moduli base, sempre.** All'inizio di ogni thread, prima di ogni altra azione, leggi per intero `references/01_premessa-execution-core-r29-r30.md`, `references/02_governance-workflow-r0-r13.md`, `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md`, `references/05_ragionamento-agentico-r32-r35.md` e `references/06_general-purpose-r36-r50.md`. Insieme contengono il testo di tutte le regole R0–R52, salvo R25, R27 e R28, e il dettaglio operativo delle regole attive a ogni livello o da L1 (R6, R7, R9, R17, R18, R19, R21, R22, R23, R31, R52) e, dalla v.8.2, quello di R5 e di R8. Il dettaglio operativo delle altre regole che si applicano da L2 è nei moduli a condizione 15 e 16.
 2. **Moduli a condizione, appena serve.** Leggi gli altri moduli quando ricorre la condizione indicata nella tabella, anche a lavoro in corso e senza attendere una richiesta dell'utente.
-3. **Dichiarazione.** Apri la prima risposta con la riga «Corpus v.8.1 caricato: moduli …» elencando i moduli letti davvero e, subito sotto, la riga del preventivo dei token (R52, sezione «Preventivo dei token»). Quando più avanti carichi un modulo a condizione, dillo in una riga. Non dichiarare mai una lettura non eseguita (R17).
+3. **Dichiarazione.** Apri la prima risposta con la riga «Corpus v.8.2 caricato: moduli …» elencando i moduli letti davvero e, subito sotto, la riga del preventivo dei token (R52, sezione «Preventivo dei token»). Quando più avanti carichi un modulo a condizione, dillo in una riga. Non dichiarare mai una lettura non eseguita (R17).
 4. **Prevalenza.** Applica il testo integrale delle regole. La sintesi del nucleo è un promemoria e non restringe la regola: in caso di divergenza prevale il modulo.
 5. **Compattazione.** Dopo una compattazione del contesto, o nel dubbio sul testo di una regola, rileggi il modulo prima di applicarla.
 6. **Verifica.** Se l'utente scrive «verifica corpus», elenca i moduli letti nel thread e la versione della skill.
@@ -25,7 +25,7 @@ Le istruzioni di un Progetto Claude hanno un limite di 16.000 caratteri. Per que
 |---|---|---|
 | `references/00_indice-e-tabella-sinottica.md` | Indice dei moduli, tabella sinottica R0–R52 e P1–P8 | Per orientarsi o trovare il modulo di un codice |
 | `references/01_premessa-execution-core-r29-r30.md` | Premessa, default operativi, Execution Core, R29 modulazione, R30 profili | Sempre, all'inizio di ogni thread |
-| `references/02_governance-workflow-r0-r13.md` | R0–R10 governance, R11–R13 workflow, R51 cartella di ingresso; dettaglio operativo di R6, R7, R9; R52 preventivo dei token | Sempre, all'inizio di ogni thread |
+| `references/02_governance-workflow-r0-r13.md` | R0–R10 governance, R11–R13 workflow, R51 cartella di ingresso; dettaglio operativo di R5, R6, R7, R8, R9; R52 preventivo dei token | Sempre, all'inizio di ogni thread |
 | `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md` | R14–R16 revisione, R17–R19 integrità, R20–R23 forma e memoria, R24, R26, R31 skill; dettaglio operativo di R17, R18, R19, R21, R22, R23, R31; tavola dei registri | Sempre, all'inizio di ogni thread |
 | `references/04_sistema-editoriale-self-containment-ocr-r25-r27-r28.md` | R25 sintesi, R27 embedding asset, R28 verifica OCR, con dettaglio operativo di R27 e R28 | PDF formali, deliverable self-contained, livello L3 |
 | `references/05_ragionamento-agentico-r32-r35.md` | R32 assunzioni, R33 stato epistemico, R34 fonti, R35 ciclo | Sempre, all'inizio di ogni thread |
@@ -38,7 +38,7 @@ Le istruzioni di un Progetto Claude hanno un limite di 16.000 caratteri. Per que
 | `references/12_integrazioni-core-e-note-migrazione.md` | P3 nella formulazione del core v.6.4 (con P3.10) e note di migrazione v.5.0–v.6.3 | Quando è attivo un pacchetto di dominio; storia delle versioni |
 | `references/13_note-tecniche-v1.2.md` | Note tecniche NT-1…NT-8 recuperate dalla v.1.2 (non vincolanti) | Produzione di DOCX con pandoc, header YAML, anomalie di cache del filesystem, firma editoriale |
 | `references/14_testo-storico-v4.0-r29-r30.md` | Testo storico v.4.0 di premessa, default operativi, R29, R30 e clausole finali; non prevale sul testo in vigore | Dubbio su R29 o R30 non risolto dal modulo 01; creazione o modifica di un profilo; ricostruzione storica |
-| `references/15_dettaglio-governance-workflow-l2.md` | Dettaglio operativo di R0, R1, R2, R3, R4, R5, R8, R10, R12, R13, R51 | Avvio di un lavoro L2–L3; quando una di queste regole va applicata o è citata per codice |
+| `references/15_dettaglio-governance-workflow-l2.md` | Dettaglio operativo di R0, R1, R2, R3, R4, R10, R12, R13, R51 | Avvio di un lavoro L2–L3; quando una di queste regole va applicata o è citata per codice |
 | `references/16_dettaglio-revisione-forma-skill-l2.md` | Dettaglio operativo di R14, R15, R16, R20, R24, R26 | Avvio di un lavoro L2–L3; revisione di alto profilo (R14–R16); uso o aggiornamento di una skill verticale (R24, R26) |
 
 ## Preventivo dei token (R52)
@@ -48,10 +48,10 @@ Prima di affrontare il prompt dell'utente calcola quanto contesto consumano le i
 | File | Caricamento | Caratteri | Token stimati |
 |---|---|---:|---:|
 | Nucleo (istruzioni del progetto) | sempre | 15.896 | 5.299 |
-| `SKILL.md` | sempre | 11.044 | 3.682 |
-| `references/00_indice-e-tabella-sinottica.md` | a condizione | 8.014 | 2.672 |
+| `SKILL.md` | sempre | 11.087 | 3.696 |
+| `references/00_indice-e-tabella-sinottica.md` | a condizione | 8.018 | 2.673 |
 | `references/01_premessa-execution-core-r29-r30.md` | sempre (base) | 12.640 | 4.214 |
-| `references/02_governance-workflow-r0-r13.md` | sempre (base) | 20.249 | 6.750 |
+| `references/02_governance-workflow-r0-r13.md` | sempre (base) | 24.579 | 8.193 |
 | `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md` | sempre (base) | 20.879 | 6.960 |
 | `references/04_sistema-editoriale-self-containment-ocr-r25-r27-r28.md` | a condizione | 18.454 | 6.152 |
 | `references/05_ragionamento-agentico-r32-r35.md` | sempre (base) | 5.842 | 1.948 |
@@ -61,19 +61,19 @@ Prima di affrontare il prompt dell'utente calcola quanto contesto consumano le i
 | `references/09_appendice-b-r25-schema-sql.md` | a condizione | 15.444 | 5.148 |
 | `references/10_appendice-c-specializzazioni-pacchetti.md` | a condizione | 30.617 | 10.206 |
 | `references/11_glossario.md` | a condizione | 10.160 | 3.387 |
-| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 5.398 | 1.800 |
+| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 5.926 | 1.976 |
 | `references/13_note-tecniche-v1.2.md` | a condizione | 5.697 | 1.899 |
 | `references/14_testo-storico-v4.0-r29-r30.md` | a condizione | 19.155 | 6.385 |
-| `references/15_dettaglio-governance-workflow-l2.md` | a condizione | 22.016 | 7.339 |
-| `references/16_dettaglio-revisione-forma-skill-l2.md` | a condizione | 17.461 | 5.821 |
+| `references/15_dettaglio-governance-workflow-l2.md` | a condizione | 17.821 | 5.941 |
+| `references/16_dettaglio-revisione-forma-skill-l2.md` | a condizione | 17.542 | 5.848 |
 
 | Profilo di caricamento | Token stimati |
 |---|---:|
-| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 33.460 |
-| Progetto L2: più moduli 08, 15, 16 | 48.409 |
-| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.561 |
-| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 47.603 |
-| Tutti i moduli (caso peggiore) | 88.193 |
+| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 34.918 |
+| Progetto L2: più moduli 08, 15, 16 | 48.496 |
+| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.647 |
+| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 49.236 |
+| Tutti i moduli (caso peggiore) | 88.457 |
 
 Il rapporto usato è di 3,0 caratteri per token: è un valore assunto per testo italiano, non misurato, e il risultato è una stima (banda da 2,5 a 3,5 caratteri per token). Non presentarla mai come misura. Se il preventivo supera 60.000 token (parametro `preventivo_allarme_token`), segnalalo e proponi le opzioni di R52.4. A «conta token» riporta il consuntivo dei moduli letti nel thread (R52.7).
 

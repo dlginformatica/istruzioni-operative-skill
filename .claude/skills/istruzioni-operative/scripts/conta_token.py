@@ -16,7 +16,7 @@ Due metodi, sempre dichiarati nell'uscita:
 Esempi:
   python conta_token.py                          preventivo dei soli moduli base
   python conta_token.py --moduli 08 --prompt richiesta.txt
-  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.1.md
+  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.2.md
   python conta_token.py --tutti --json
   python conta_token.py --tabella                tabella dei pesi in Markdown (per SKILL.md)
 
@@ -32,7 +32,7 @@ CONDIZIONI = {
     "04": "PDF formali, deliverable self-contained, livello L3",
     "07": "pacchetto di dominio attivo",
     "08": "apertura di un progetto L2-L3",
-    "15": "lavoro di livello L2 o L3; regole R0-R5, R8, R10, R12, R13, R51 da applicare",
+    "15": "lavoro di livello L2 o L3; regole R0-R4, R10, R12, R13, R51 da applicare",
     "16": "lavoro di livello L2 o L3; revisione R14-R16; skill verticali R24, R26",
     "09": "R25 attivata",
     "10": "pacchetto di dominio attivo",
