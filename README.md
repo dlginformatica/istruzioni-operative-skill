@@ -1,8 +1,10 @@
 # istruzioni-operative-skill
 
-Skill per Claude con il riferimento integrale delle istruzioni operative v.8.2: regole R0–R52, Execution Core, pacchetti di dominio P1–P8, protocollo di pre-flight, schema del sistema editoriale R25 e glossario. Il testo è diviso in un indice e sedici moduli a caricamento dinamico.
+Skill per Claude con il riferimento integrale delle istruzioni operative v.8.3: regole R0–R52, Execution Core, pacchetti di dominio P1–P8, protocollo di pre-flight, schema del sistema editoriale R25 e glossario. Il testo è diviso in un indice e sedici moduli a caricamento dinamico.
 
-Versione: 8.2 (file `VERSION`). Data: 4 dicembre 2026. Classificazione: PUBBLICO.
+Versione: 8.3 (file `VERSION`). Data: 4 dicembre 2026. Classificazione: PUBBLICO.
+
+Il file [`MANUALE.md`](MANUALE.md) spiega per esteso il principio di funzionamento, l'installazione e l'impiego nei progetti.
 
 ## A che cosa serve
 
@@ -20,7 +22,7 @@ Il nucleo ordina a Claude di invocare la skill all'inizio di ogni thread (protoc
 - **sempre** i moduli base 01, 02, 03, 05 e 06, che contengono il testo di tutte le regole R0–R52 salvo R25, R27 e R28, e il dettaglio operativo delle regole attive a ogni livello o da L1 e di R5 e R8;
 - **a condizione** gli altri moduli: 04 per PDF formali, deliverable self-contained o livello L3; 07, 10 e 12 quando è attivo un pacchetto di dominio; 08, 15 e 16 all'avvio di un lavoro di livello L2 o L3 (15 e 16 contengono il dettaglio operativo delle regole che si applicano da L2); 09 se è attivato il sistema editoriale R25; 11 per il glossario; 13 per le note tecniche; 14 per il testo storico v.4.0 di R29 e R30; 00 come indice.
 
-La prima risposta di ogni thread si apre con la riga «Corpus v.8.2 caricato: moduli …» e l'elenco dei moduli letti. Il comando «verifica corpus» fa elencare i moduli letti e la versione della skill.
+La prima risposta di ogni thread si apre con la riga «Corpus v.8.3 caricato: moduli …» e l'elenco dei moduli letti. Il comando «verifica corpus» fa elencare i moduli letti e la versione della skill.
 
 ## Struttura del repository
 
@@ -32,6 +34,7 @@ La prima risposta di ogni thread si apre con la riga «Corpus v.8.2 caricato: mo
 | `.claude/skills/istruzioni-operative/scripts/conta_token.py` | Contatore per il preventivo dei token (R52) |
 | `dist/istruzioni-operative.zip` | La stessa skill, pronta per il caricamento nell'account |
 | `VERSION` | Versione del repository, uguale a quella della skill |
+| `MANUALE.md` | Manuale di installazione, impiego nei progetti e principio di funzionamento |
 | `CHANGELOG.md` | Storia delle versioni |
 | `LICENSE` | Testo della licenza CC BY 4.0 |
 
@@ -43,7 +46,7 @@ La prima risposta di ogni thread si apre con la riga «Corpus v.8.2 caricato: mo
 
 **Via 3, Claude Code.** Copia la cartella `.claude/skills/istruzioni-operative/` nel tuo repository oppure in `~/.claude/skills/`.
 
-In tutti i casi incolla il nucleo v.8.2 nelle istruzioni del Progetto: senza il nucleo la skill non viene invocata in modo sistematico.
+In tutti i casi incolla il nucleo v.8.3 nelle istruzioni del Progetto: senza il nucleo la skill non viene invocata in modo sistematico.
 
 ## Manutenzione e aggiornamento
 
@@ -73,3 +76,7 @@ La versione 8.1 non cambia il testo di alcuna regola. Sposta nei nuovi moduli a 
 ## Novità della versione 8.2
 
 La versione 8.2 non cambia il testo di alcuna regola. Riporta nel modulo base 02 il dettaglio operativo di R5 (quality gate) e di R8 (continuità tra sessioni), che la versione 8.1 aveva collocato nel modulo a condizione 15; il dettaglio di R20 resta nel modulo a condizione 16. Il preventivo per ogni thread sale da circa 33.500 a circa 34.900 token stimati.
+
+## Novità della versione 8.3
+
+La versione 8.3 non cambia il testo di alcuna regola né la collocazione del dettaglio. Aggiunge il file `MANUALE.md`, che non fa parte dei moduli e non viene caricato nei thread. Il preventivo per ogni thread resta di circa 34.900 token stimati.

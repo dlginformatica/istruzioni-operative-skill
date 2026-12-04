@@ -1,4 +1,4 @@
-<!-- Titolo: Appendice B — sistema editoriale R25 e schema SQL canonico. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. -->
+<!-- Titolo: Appendice B — sistema editoriale R25 e schema SQL canonico. Versione: 8.3. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. -->
 
 # APPENDICE B — SISTEMA EDITORIALE R25: COMPONENTI E SCHEMA SQL CANONICO
 

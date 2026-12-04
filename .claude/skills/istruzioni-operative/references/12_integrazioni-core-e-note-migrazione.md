@@ -1,4 +1,4 @@
-<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
+<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.3. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
 
 ## Pacchetto P3 nella formulazione del corpus core v.6.4
 
@@ -47,3 +47,7 @@ La v.8.1 non cambia il testo di alcuna regola. Sposta dai moduli base ai nuovi m
 ## Nota di migrazione v.8.1 → v.8.2
 
 La v.8.2 non cambia il testo di alcuna regola. Riporta nel modulo base 02 il dettaglio operativo di R5 (quality gate) e di R8 (continuità tra sessioni), che la v.8.1 aveva collocato nel modulo a condizione 15; il dettaglio di R20 resta nel modulo a condizione 16. Il modulo 15 contiene ora il dettaglio di R0, R1, R2, R3, R4, R10, R12, R13, R51. Chi ha installato la skill v.8.1 sostituisce l'intera cartella della skill e il nucleo del progetto. Decisione dell'utente del 4 dicembre 2026.
+
+## Nota di migrazione v.8.2 → v.8.3
+
+La v.8.3 non cambia il testo di alcuna regola né la collocazione del dettaglio. Aggiunge alla release e al repository della skill un manuale di installazione, impiego e funzionamento, che non fa parte dei moduli e non viene caricato nei thread. Nel nucleo corregge l'indicazione dei moduli della skill, da «01–13» a «01–16». Richiesta dell'utente del 4 dicembre 2026.
