@@ -33,3 +33,9 @@ Prima versione pubblicata in questo repository.
 - Il modulo 15 contiene il dettaglio di R0, R1, R2, R3, R4, R10, R12, R13, R51.
 - Tabella dei pesi e profili di caricamento di `SKILL.md` rigenerati.
 - `README.md`: descrizione dei moduli 13–16, dello script e del file `LICENSE` allineata al contenuto del repository.
+
+## 8.3 — 4 dicembre 2026
+
+- Nuovo file `MANUALE.md`: principio di funzionamento, installazione, impiego nei progetti, mappa delle regole, pesi dei moduli, glossario essenziale.
+- Nessuna modifica al testo delle regole e alla collocazione del dettaglio; intestazioni dei moduli, `SKILL.md` e `VERSION` portati alla versione 8.3; nota di migrazione v.8.2 → v.8.3 nel modulo 12.
+- `README.md`: rinvio al manuale.
