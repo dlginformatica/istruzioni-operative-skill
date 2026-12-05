@@ -1,4 +1,4 @@
-<!-- Titolo: Ragionamento agentico R32–R35. Versione: 8.2. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. -->
+<!-- Titolo: Ragionamento agentico R32–R35. Versione: 8.4. Data: 5 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. -->
 
 ## BLOCCO IX — RAGIONAMENTO AGENTICO E PRODUZIONE SOSTANZIALE (R32–R35)
 
