@@ -2,7 +2,7 @@
 
 Installazione, impiego nei progetti, principio di funzionamento
 
-Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4. Data: 5 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
+Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4.1. Data: 5 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
 
 ## A chi serve e come leggerlo
 
@@ -252,14 +252,14 @@ Il configuratore (`01_configuratore-istruzioni.html`) è una pagina autonoma: si
 
 **App Android.** La cartella `android/` contiene il progetto, da aprire con Android Studio, di un'app che mostra lo stesso configuratore e salva sul dispositivo lo zip della skill e il nucleo. I passi di compilazione sono in `android/README.md`.
 
-Della versione 3.3.3 dell'app, che contiene la skill e il nucleo della v.8.3, esiste un file di installazione compilato il 4 dicembre 2026 sul computer del committente: `ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (6.535.360 byte, firma di debug, impronta SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`), conservato nella cartella di progetto, sottocartella `v.8.3/apk/`, e confermato valido dal committente; non è distribuito nel repository. Della versione 3.3.2, che contiene la v.8.2, resta il file `v.8.2/apk/ConfiguratoreIstruzioniOperative-3.3.2-debug.apk` (SHA-256 `a2ecb58b3162044a06e23b43d865fa727e438f886015e6a95e9bb1616daa592c`). Per installare un file di installazione su un dispositivo Android:
+Della versione 3.3.4 dell'app, che contiene la skill e il nucleo della v.8.4, esiste un file di installazione compilato il 5 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-3.3.4-debug.apk` (6.535.620 byte, firma di debug, impronta SHA-256 `2f8e3679c4c795c052e0236574f84eda1d4df471421d9694c493cbc911b3dd43`), nella cartella `apk/` della release v.8.4.1; non è distribuito nel repository. Della versione 3.3.3, che contiene la v.8.3, resta il file `v.8.3/apk/ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`). Per installare un file di installazione su un dispositivo Android:
 
 1. Copia il file sul dispositivo, per esempio con un cavo USB o da una cartella condivisa.
 2. Confronta l'impronta del file con quella riportata sopra, se hai uno strumento per calcolarla.
 3. Apri il file dal gestore dei file del dispositivo. Android chiede di consentire l'installazione di app da questa origine: il consenso si dà dalle impostazioni che il sistema propone in quel momento, e si può revocare dopo l'installazione.
 4. Conferma l'installazione e apri l'app «Configuratore Istruzioni Operative».
 
-Tre avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa. Il configuratore 3.3.3, nella pagina e nell'app, contiene la v.8.3: lo zip della skill e il nucleo che salva sono quelli della v.8.3, non della v.8.4; le regole sono le stesse, ma il numero di versione e la descrizione della skill no, e nucleo e skill installati devono avere lo stesso numero. Per la v.8.4 si installano il nucleo e lo zip della skill di questa release, oppure il repository. Infine, chi ha costruito questa release ha verificato l'esistenza e l'impronta del file, non il suo funzionamento su un dispositivo.
+Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato la 3.3.3 con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 3.3.4 e la versione 3.3.4, non il suo funzionamento su un dispositivo.
 
 ---
 
@@ -517,4 +517,4 @@ Il glossario completo è nel modulo 11 della skill.
 
 **Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: la versione 3.3.3 non è stata compilata; della versione 3.3.2 compilata sono state verificate esistenza e impronta del file, non il funzionamento su un dispositivo.
 
-**Validità.** Il manuale descrive la release v.8.4 del 5 dicembre 2026. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
+**Validità.** Il manuale descrive la release v.8.4.1 del 5 dicembre 2026, che ha la skill e il nucleo della v.8.4 e il configuratore 3.3.4. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
