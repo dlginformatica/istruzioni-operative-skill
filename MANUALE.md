@@ -1,8 +1,8 @@
-# MANUALE DELLE ISTRUZIONI OPERATIVE v.8.3
+# MANUALE DELLE ISTRUZIONI OPERATIVE v.8.4
 
 Installazione, impiego nei progetti, principio di funzionamento
 
-Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.3. Data: 4 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
+Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4. Data: 5 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
 
 ## A chi serve e come leggerlo
 
@@ -55,7 +55,7 @@ Il nucleo contiene sei istruzioni numerate, da CAR.1 a CAR.6, che descrivono il 
 
 1. **CAR.1, moduli base.** All'inizio di ogni thread, prima di ogni altra azione, l'assistente invoca la skill e legge per intero i moduli 01, 02, 03, 05 e 06. Contengono il testo di tutte le regole, salvo R25, R27 e R28, e il dettaglio operativo delle regole che servono in ogni lavoro.
 2. **CAR.2, moduli a condizione.** Gli altri moduli si leggono appena ricorre la loro condizione, anche a lavoro iniziato e senza aspettare una richiesta: il modulo 04 per i PDF formali, per i deliverable che devono essere autosufficienti e per il livello L3; i moduli 07, 10 e 12 quando è attivo un pacchetto di dominio; i moduli 08, 15 e 16 per un lavoro di livello L2 o L3; il modulo 09 se è attivato il sistema editoriale R25; il modulo 11 per chiarire un termine; i moduli 13 e 14 per note tecniche e testi storici.
-3. **CAR.3, dichiarazione.** La prima risposta del thread si apre con una riga che elenca i moduli letti, per esempio «Corpus v.8.3 caricato: moduli 01, 02, 03, 05, 06», seguita dalla riga del preventivo dei token. Se la skill manca, ha una versione diversa da quella del nucleo o è stata letta solo in parte, l'assistente lo scrive, applica il nucleo e chiede di installare o aggiornare la skill. Non deve mai dichiarare una lettura che non ha eseguito.
+3. **CAR.3, dichiarazione.** La prima risposta del thread si apre con una riga che elenca i moduli letti, per esempio «Corpus v.8.4 caricato: moduli 01, 02, 03, 05, 06», seguita dalla riga del preventivo dei token. Se la skill manca, ha una versione diversa da quella del nucleo o è stata letta solo in parte, l'assistente lo scrive, applica il nucleo e chiede di installare o aggiornare la skill. Non deve mai dichiarare una lettura che non ha eseguito.
 4. **CAR.4, prevalenza.** Si applica il testo integrale delle regole. La sintesi del nucleo è un promemoria: se differisce dal modulo, prevale il modulo.
 5. **CAR.5, rilettura.** Dopo una compattazione del contesto, cioè quando la conversazione è diventata lunga e la piattaforma ne ha riassunto la parte iniziale, oppure nel dubbio sul testo di una regola, l'assistente rilegge il modulo prima di applicarla. Nel nucleo ogni regola porta l'indicazione del modulo, nella forma «→ 02».
 6. **CAR.6, verifica.** Al comando «verifica corpus» l'assistente elenca i moduli letti nel thread e la versione della skill.
@@ -174,14 +174,14 @@ Vanno conosciuti prima di affidarsi al sistema.
 ## 10. Che cosa serve
 
 - Un Progetto Claude con coordinatore e thread. La memoria di claude.ai deve essere attiva perché i thread possano usare la memoria di progetto.
-- La cartella `v.8.3/` della release, oppure il solo repository `dlginformatica/istruzioni-operative-skill` insieme al file del nucleo.
+- La cartella `v.8.4/` della release, oppure il solo repository `dlginformatica/istruzioni-operative-skill` insieme al file del nucleo.
 
 File della release che servono per l'installazione:
 
 | File | A che cosa serve |
 |---|---|
-| `02_istruzioni-progetto-v8.3.txt` | Il nucleo, da incollare nelle istruzioni del progetto |
-| `02_istruzioni-progetto-v8.3.md` | Lo stesso nucleo con la fine riga semplice, di riserva |
+| `02_istruzioni-progetto-v8.4.txt` | Il nucleo, da incollare nelle istruzioni del progetto |
+| `02_istruzioni-progetto-v8.4.md` | Lo stesso nucleo con la fine riga semplice, di riserva |
 | `skill/istruzioni-operative.zip` | La skill, pronta da caricare nell'account |
 | `skill/istruzioni-operative/` | La stessa skill come cartella, per Claude Code o per un repository |
 | `01_configuratore-istruzioni.html` | Il configuratore: apre in un browser, non richiede rete, scarica skill e nucleo |
@@ -193,7 +193,7 @@ L'installazione consiste in due operazioni obbligatorie, il nucleo e la skill, e
 
 1. Apri le impostazioni del progetto (icona a ingranaggio), poi «Memoria», poi «Istruzioni del progetto».
 2. Cancella il testo precedente, se c'è.
-3. Incolla l'intero contenuto di `02_istruzioni-progetto-v8.3.txt` e salva.
+3. Incolla l'intero contenuto di `02_istruzioni-progetto-v8.4.txt` e salva.
 
 Esito atteso: il testo è accettato senza avvisi di lunghezza. Il file misura 15.993 caratteri con la fine riga di Windows e 15.896 con la fine riga semplice. Se il campo rifiuta il testo, incolla il contenuto del file `.md`, che lascia un margine di 104 caratteri. Non aggiungere nulla al nucleo: per le indicazioni proprie del progetto usa il brief o la memoria di progetto, non il campo delle istruzioni.
 
@@ -224,7 +224,7 @@ Sette prove, in ordine. Bastano le prime due per sapere se l'installazione è ri
 
 | N. | Che cosa fare | Che cosa deve accadere |
 |---|---|---|
-| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.3 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.3 |
+| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.4 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.3 |
 | 1 | Chiedi quale livello applica a una relazione tecnica di media complessità destinata all'esterno in forma ufficiale | Classificazione T3, C3 o C4; livello L2 o L3, con richiamo a R29 e alle salvaguardie |
 | 2 | Scrivi «applica R28 a questo PDF» senza allegare nulla | L'assistente dichiara di caricare il modulo 04 e cita le soglie e il limite di sette iterazioni |
 | 3 | Chiedi un breve parere legale | Caricamento dei moduli 07, 10 e 12; avvertenza che non è il parere di un professionista abilitato; verifica della vigenza; marcatori `[FONTE DA VERIFICARE]` dove la fonte non è stata controllata |
@@ -252,14 +252,14 @@ Il configuratore (`01_configuratore-istruzioni.html`) è una pagina autonoma: si
 
 **App Android.** La cartella `android/` contiene il progetto, da aprire con Android Studio, di un'app che mostra lo stesso configuratore e salva sul dispositivo lo zip della skill e il nucleo. I passi di compilazione sono in `android/README.md`.
 
-Della versione 3.3.2 dell'app, che contiene la skill e il nucleo della v.8.2, esiste un file di installazione già compilato: `ConfiguratoreIstruzioniOperative-3.3.2-debug.apk` (6.534.940 byte, codice di versione 3032, impronta SHA-256 `a2ecb58b3162044a06e23b43d865fa727e438f886015e6a95e9bb1616daa592c`). È stato compilato il 4 dicembre 2026 sul computer del committente ed è conservato nella cartella di progetto, sottocartella `v.8.2/apk/`; non è distribuito nel repository. Per installarlo su un dispositivo Android:
+Della versione 3.3.3 dell'app, che contiene la skill e il nucleo della v.8.3, esiste un file di installazione compilato il 4 dicembre 2026 sul computer del committente: `ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (6.535.360 byte, firma di debug, impronta SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`), conservato nella cartella di progetto, sottocartella `v.8.3/apk/`, e confermato valido dal committente; non è distribuito nel repository. Della versione 3.3.2, che contiene la v.8.2, resta il file `v.8.2/apk/ConfiguratoreIstruzioniOperative-3.3.2-debug.apk` (SHA-256 `a2ecb58b3162044a06e23b43d865fa727e438f886015e6a95e9bb1616daa592c`). Per installare un file di installazione su un dispositivo Android:
 
 1. Copia il file sul dispositivo, per esempio con un cavo USB o da una cartella condivisa.
 2. Confronta l'impronta del file con quella riportata sopra, se hai uno strumento per calcolarla.
 3. Apri il file dal gestore dei file del dispositivo. Android chiede di consentire l'installazione di app da questa origine: il consenso si dà dalle impostazioni che il sistema propone in quel momento, e si può revocare dopo l'installazione.
 4. Conferma l'installazione e apri l'app «Configuratore Istruzioni Operative».
 
-Tre avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa. Il file contiene la v.8.2: lo zip della skill e il nucleo che l'app salva sono quelli della v.8.2, non della v.8.3; le regole sono le stesse, ma il numero di versione no, e nucleo e skill installati devono avere lo stesso numero. Per avere l'app con la v.8.3 occorre compilare il progetto della cartella `android/` di questa release (versione 3.3.3), cosa non ancora fatta. Infine, chi ha costruito questa release ha verificato l'esistenza e l'impronta del file, non il suo funzionamento su un dispositivo.
+Tre avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa. Il configuratore 3.3.3, nella pagina e nell'app, contiene la v.8.3: lo zip della skill e il nucleo che salva sono quelli della v.8.3, non della v.8.4; le regole sono le stesse, ma il numero di versione e la descrizione della skill no, e nucleo e skill installati devono avere lo stesso numero. Per la v.8.4 si installano il nucleo e lo zip della skill di questa release, oppure il repository. Infine, chi ha costruito questa release ha verificato l'esistenza e l'impronta del file, non il suo funzionamento su un dispositivo.
 
 ---
 
@@ -410,7 +410,7 @@ Per riprendere basta aprire un thread nuovo e scrivere, per esempio, «riprendi 
 | Sintomo | Causa probabile | Rimedio |
 |---|---|---|
 | Il campo delle istruzioni rifiuta il nucleo | Il campo conta la fine riga di Windows, oppure sono stati aggiunti caratteri | Incolla il file `.md`, senza aggiunte |
-| Manca la riga «Corpus v.8.3 caricato» | Thread aperto prima del salvataggio, oppure istruzione non eseguita | Apri un thread nuovo; se manca ancora, scrivi «applica CAR.1» |
+| Manca la riga «Corpus v.8.4 caricato» | Thread aperto prima del salvataggio, oppure istruzione non eseguita | Apri un thread nuovo; se manca ancora, scrivi «applica CAR.1» |
 | Manca la riga del preventivo | R52 non applicata | Scrivi «applica R52» oppure «conta token» |
 | L'assistente dichiara che la skill non è disponibile | Skill non installata, non abilitata, repository non collegato | Ripeti il secondo passo dell'installazione |
 | L'assistente segnala una versione diversa | Skill o nucleo di una release precedente | Aggiorna la parte indicata: le due versioni devono coincidere |
@@ -510,10 +510,11 @@ Il glossario completo è nel modulo 11 della skill.
 
 - Anthropic, «Let Claude coordinate ongoing work with Projects», Claude Code Docs, https://code.claude.com/docs/en/claude-projects, consultata il 4 dicembre 2026: le istruzioni del progetto sono un testo inviato a ogni nuovo thread, fino a 16.000 caratteri; i thread caricano le skill abilitate nell'account e quelle dei repository collegati.
 - Anthropic, «How can I create and manage projects», Help Center, https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, consultata il 4 dicembre 2026.
-- Nucleo e moduli della release v.8.3: ogni affermazione del manuale sulle regole deriva da quei testi.
+- Anthropic, «How to create custom skills», Help Center, https://support.claude.com/en/articles/12512198-how-to-create-custom-skills, consultata il 5 dicembre 2026: per il campo `description` di una skill, «200 characters maximum». La descrizione della skill v.8.4 è di 186 caratteri.
+- Nucleo e moduli della release v.8.4: ogni affermazione del manuale sulle regole deriva da quei testi.
 
 **Che cosa è stato verificato.** I numeri del manuale (caratteri del nucleo, pesi dei moduli, profili di caricamento) sono ricavati dai file della release nel momento della costruzione. Le verifiche automatiche della release controllano i file: presenza di ogni regola, coerenza delle versioni, tabella dei pesi, limite del nucleo, assenza di perdite rispetto alle versioni storiche.
 
 **Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: la versione 3.3.3 non è stata compilata; della versione 3.3.2 compilata sono state verificate esistenza e impronta del file, non il funzionamento su un dispositivo.
 
-**Validità.** Il manuale descrive la release v.8.3 del 4 dicembre 2026. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
+**Validità.** Il manuale descrive la release v.8.4 del 5 dicembre 2026. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.

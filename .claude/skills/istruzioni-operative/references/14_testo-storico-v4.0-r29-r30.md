@@ -1,4 +1,4 @@
-<!-- Titolo: Testo storico v.4.0 di premessa, default operativi, R29, R30 e clausole finali. Versione: 8.3. Data: 4 dicembre 2026. Autori: utente (testo delle regole della v.4.0), assistente Claude (selezione e chiave di lettura). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: `18_corpus-esteso-v4.0.md` (v.4.0, 11 giugno 2026), testo riprodotto senza modifiche. -->
+<!-- Titolo: Testo storico v.4.0 di premessa, default operativi, R29, R30 e clausole finali. Versione: 8.4. Data: 5 dicembre 2026. Autori: utente (testo delle regole della v.4.0), assistente Claude (selezione e chiave di lettura). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: `18_corpus-esteso-v4.0.md` (v.4.0, 11 giugno 2026), testo riprodotto senza modifiche. -->
 
 # TESTO STORICO v.4.0 — PREMESSA, DEFAULT OPERATIVI, R29, R30, CLAUSOLE FINALI
 

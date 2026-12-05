@@ -39,3 +39,7 @@ Prima versione pubblicata in questo repository.
 - Nuovo file `MANUALE.md`: principio di funzionamento, installazione, impiego nei progetti, mappa delle regole, pesi dei moduli, glossario essenziale.
 - Nessuna modifica al testo delle regole e alla collocazione del dettaglio; intestazioni dei moduli, `SKILL.md` e `VERSION` portati alla versione 8.3; nota di migrazione v.8.2 → v.8.3 nel modulo 12.
 - `README.md`: rinvio al manuale.
+
+## 8.4 — 5 dicembre 2026
+
+Descrizione della skill accorciata da 575 a 186 caratteri, entro il limite di 200 del centro assistenza. Numero di versione 8.4 in `VERSION`, `SKILL.md`, intestazioni dei moduli e nucleo; nota di migrazione nel modulo 12; tabella dei pesi di `SKILL.md` aggiornata. Nessuna regola modificata.

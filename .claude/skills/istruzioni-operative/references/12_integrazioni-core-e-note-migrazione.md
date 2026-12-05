@@ -1,4 +1,4 @@
-<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.3. Data: 4 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
+<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.4. Data: 5 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
 
 ## Pacchetto P3 nella formulazione del corpus core v.6.4
 
@@ -51,3 +51,7 @@ La v.8.2 non cambia il testo di alcuna regola. Riporta nel modulo base 02 il det
 ## Nota di migrazione v.8.2 → v.8.3
 
 La v.8.3 non cambia il testo di alcuna regola né la collocazione del dettaglio. Aggiunge alla release e al repository della skill un manuale di installazione, impiego e funzionamento, che non fa parte dei moduli e non viene caricato nei thread. Nel nucleo corregge l'indicazione dei moduli della skill, da «01–13» a «01–16». Richiesta dell'utente del 4 dicembre 2026.
+
+## Nota di migrazione v.8.3 → v.8.4
+
+La v.8.4 non cambia il testo di alcuna regola né la collocazione del dettaglio. Accorcia la descrizione della skill (campo `description` di `SKILL.md`) entro 200 caratteri, il limite indicato dal centro assistenza di Claude per le skill caricate nell'account; le condizioni di invocazione restano nel corpo di `SKILL.md` e nel nucleo (CAR.1–CAR.6). Chi ha installato la skill v.8.3 sostituisce l'intera cartella della skill e il nucleo del progetto, perché le due versioni devono coincidere. Richiesta dell'utente del 5 dicembre 2026.
