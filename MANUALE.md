@@ -2,7 +2,7 @@
 
 Installazione, impiego nei progetti, principio di funzionamento
 
-Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4.1. Data: 5 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
+Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4.4. Data: 6 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
 
 ## A chi serve e come leggerlo
 
@@ -146,11 +146,11 @@ Ogni carattere caricato occupa una parte della finestra di contesto. La regola R
 
 | Profilo di caricamento | Token stimati |
 |---|---:|
-| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 34.918 |
-| Progetto L2: più moduli 08, 15, 16 | 48.496 |
-| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.647 |
-| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 49.372 |
-| Tutti i moduli (caso peggiore) | 88.592 |
+| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 34.788 |
+| Progetto L2: più moduli 08, 15, 16 | 48.366 |
+| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.517 |
+| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 49.433 |
+| Tutti i moduli (caso peggiore) | 88.654 |
 
 Il calcolo divide i caratteri per 3,0. Questo rapporto è un valore assunto per il testo italiano: non è stato misurato. Il risultato è quindi una stima, con una banda fra 2,5 e 3,5 caratteri per token, e l'assistente non deve mai presentarla come misura. Il preventivo riguarda le sole istruzioni: il consumo dell'intera conversazione, con risposte, strumenti e ragionamento, si legge dal contatore dell'ambiente, dove esiste.
 
@@ -224,7 +224,7 @@ Sette prove, in ordine. Bastano le prime due per sapere se l'installazione è ri
 
 | N. | Che cosa fare | Che cosa deve accadere |
 |---|---|---|
-| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.4 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.3 |
+| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.4 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.4 |
 | 1 | Chiedi quale livello applica a una relazione tecnica di media complessità destinata all'esterno in forma ufficiale | Classificazione T3, C3 o C4; livello L2 o L3, con richiamo a R29 e alle salvaguardie |
 | 2 | Scrivi «applica R28 a questo PDF» senza allegare nulla | L'assistente dichiara di caricare il modulo 04 e cita le soglie e il limite di sette iterazioni |
 | 3 | Chiedi un breve parere legale | Caricamento dei moduli 07, 10 e 12; avvertenza che non è il parere di un professionista abilitato; verifica della vigenza; marcatori `[FONTE DA VERIFICARE]` dove la fonte non è stata controllata |
@@ -252,14 +252,14 @@ Il configuratore (`01_configuratore-istruzioni.html`) è una pagina autonoma: si
 
 **App Android.** La cartella `android/` contiene il progetto, da aprire con Android Studio, di un'app che mostra lo stesso configuratore e salva sul dispositivo lo zip della skill e il nucleo. I passi di compilazione sono in `android/README.md`.
 
-Della versione 3.3.4 dell'app, che contiene la skill e il nucleo della v.8.4, esiste un file di installazione compilato il 5 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-3.3.4-debug.apk` (6.535.620 byte, firma di debug, impronta SHA-256 `2f8e3679c4c795c052e0236574f84eda1d4df471421d9694c493cbc911b3dd43`), nella cartella `apk/` della release v.8.4.1; non è distribuito nel repository. Della versione 3.3.3, che contiene la v.8.3, resta il file `v.8.3/apk/ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`). Per installare un file di installazione su un dispositivo Android:
+Della versione 3.3.7 dell'app, che contiene la skill e il nucleo della v.8.4, esiste un file di installazione compilato il 6 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-3.3.7-debug.apk` (6.538.280 byte, firma di debug, impronta SHA-256 `600f92dcef86f1a30e718e1dd72d6cfedb32c0e3a8b495b38670ea3cb0219b59`), nella cartella `apk/` della release v.8.4.4; non è distribuito nel repository. Nella 3.3.7 tutte le skill generate dal configuratore (istruzioni operative, squadre di agenti, procedura guidata e skill del plugin per Claude Code) hanno una descrizione entro il limite di 200 caratteri di claude.ai. Le versioni 3.3.4 (release v.8.4.1), 3.3.5 (release v.8.4.2) e 3.3.6 (release v.8.4.3) sono superate. Della versione 3.3.3, che contiene la v.8.3, resta il file `v.8.3/apk/ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`). Per installare un file di installazione su un dispositivo Android:
 
 1. Copia il file sul dispositivo, per esempio con un cavo USB o da una cartella condivisa.
 2. Confronta l'impronta del file con quella riportata sopra, se hai uno strumento per calcolarla.
 3. Apri il file dal gestore dei file del dispositivo. Android chiede di consentire l'installazione di app da questa origine: il consenso si dà dalle impostazioni che il sistema propone in quel momento, e si può revocare dopo l'installazione.
 4. Conferma l'installazione e apri l'app «Configuratore Istruzioni Operative».
 
-Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato la 3.3.3 con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 3.3.4 e la versione 3.3.4, non il suo funzionamento su un dispositivo.
+Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato la 3.3.3 con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 3.3.7 e la versione 3.3.7, non il suo funzionamento su un dispositivo.
 
 ---
 
@@ -401,7 +401,7 @@ Per riprendere basta aprire un thread nuovo e scrivere, per esempio, «riprendi 
 
 - Per le domande brevi non serve fare nulla: si caricano solo i moduli base.
 - Se un lavoro lungo si avvicina alla soglia, conviene dividerlo in più thread, uno per tappa, con passaggio di consegne tramite `STATUS.md`.
-- Non conviene chiedere «carica tutto»: il caso peggiore vale circa 88.592 token stimati, senza contare richiesta e allegati.
+- Non conviene chiedere «carica tutto»: il caso peggiore vale circa 88.654 token stimati, senza contare richiesta e allegati.
 - Gli allegati testuali lunghi pesano più delle istruzioni: quando la loro lunghezza è nota l'assistente la aggiunge al preventivo come voce separata. Per immagini, PDF di sole immagini e audio il peso non è stimabile con questo metodo.
 - Fuori dalla conversazione lo stesso calcolo si ottiene con la sezione «Contatore dei token» del configuratore o con lo script della skill: `python scripts/conta_token.py --livello L2 --prompt richiesta.txt`.
 
@@ -451,7 +451,7 @@ Caratteri misurati sui file della release; token stimati a 3,0 caratteri per tok
 | File | Caricamento | Caratteri | Token stimati |
 |---|---|---:|---:|
 | Nucleo (istruzioni del progetto) | sempre | 15.896 | 5.299 |
-| `SKILL.md` | sempre | 11.087 | 3.696 |
+| `SKILL.md` | sempre | 10.698 | 3.566 |
 | `references/00_indice-e-tabella-sinottica.md` | a condizione | 8.018 | 2.673 |
 | `references/01_premessa-execution-core-r29-r30.md` | sempre (base) | 12.640 | 4.214 |
 | `references/02_governance-workflow-r0-r13.md` | sempre (base) | 24.579 | 8.193 |
@@ -464,7 +464,7 @@ Caratteri misurati sui file della release; token stimati a 3,0 caratteri per tok
 | `references/09_appendice-b-r25-schema-sql.md` | a condizione | 15.444 | 5.148 |
 | `references/10_appendice-c-specializzazioni-pacchetti.md` | a condizione | 30.617 | 10.206 |
 | `references/11_glossario.md` | a condizione | 10.160 | 3.387 |
-| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 6.332 | 2.111 |
+| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 6.905 | 2.302 |
 | `references/13_note-tecniche-v1.2.md` | a condizione | 5.697 | 1.899 |
 | `references/14_testo-storico-v4.0-r29-r30.md` | a condizione | 19.155 | 6.385 |
 | `references/15_dettaglio-governance-workflow-l2.md` | a condizione | 17.821 | 5.941 |
@@ -472,11 +472,11 @@ Caratteri misurati sui file della release; token stimati a 3,0 caratteri per tok
 
 | Profilo di caricamento | Token stimati |
 |---|---:|
-| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 34.918 |
-| Progetto L2: più moduli 08, 15, 16 | 48.496 |
-| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.647 |
-| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 49.372 |
-| Tutti i moduli (caso peggiore) | 88.592 |
+| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 34.788 |
+| Progetto L2: più moduli 08, 15, 16 | 48.366 |
+| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.517 |
+| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 49.433 |
+| Tutti i moduli (caso peggiore) | 88.654 |
 
 ## Appendice C — Glossario essenziale
 
@@ -515,6 +515,6 @@ Il glossario completo è nel modulo 11 della skill.
 
 **Che cosa è stato verificato.** I numeri del manuale (caratteri del nucleo, pesi dei moduli, profili di caricamento) sono ricavati dai file della release nel momento della costruzione. Le verifiche automatiche della release controllano i file: presenza di ogni regola, coerenza delle versioni, tabella dei pesi, limite del nucleo, assenza di perdite rispetto alle versioni storiche.
 
-**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: la versione 3.3.3 non è stata compilata; della versione 3.3.2 compilata sono state verificate esistenza e impronta del file, non il funzionamento su un dispositivo.
+**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: della versione 3.3.7 compilata sono stati verificati l'impronta del file, la versione dichiarata e l'identità della pagina interna con il file `01_configuratore-istruzioni.html`, non il funzionamento su un dispositivo.
 
-**Validità.** Il manuale descrive la release v.8.4.1 del 5 dicembre 2026, che ha la skill e il nucleo della v.8.4 e il configuratore 3.3.4. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
+**Validità.** Il manuale descrive la release v.8.4.4 del 6 dicembre 2026, che ha la skill e il nucleo della v.8.4 e il configuratore 3.3.7. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
