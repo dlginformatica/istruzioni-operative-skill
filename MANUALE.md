@@ -2,7 +2,7 @@
 
 Installazione, impiego nei progetti, principio di funzionamento
 
-Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4.3. Data: 6 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
+Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.4.4. Data: 6 dicembre 2026. Autori: DLG Informatica, assistente Claude. Hash: non riportato nel file; l'integrità è data dalla cronologia del repository. Classificazione: PUBBLICO.
 
 ## A chi serve e come leggerlo
 
@@ -252,14 +252,14 @@ Il configuratore (`01_configuratore-istruzioni.html`) è una pagina autonoma: si
 
 **App Android.** La cartella `android/` contiene il progetto, da aprire con Android Studio, di un'app che mostra lo stesso configuratore e salva sul dispositivo lo zip della skill e il nucleo. I passi di compilazione sono in `android/README.md`.
 
-Della versione 3.3.6 dell'app, che contiene la skill e il nucleo della v.8.4, esiste un file di installazione compilato il 6 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-3.3.6-debug.apk` (6.537.904 byte, firma di debug, impronta SHA-256 `e968128a7682d9f7d0f418bcbecffc6f0b1a53d03edeeb9c54772212311c0ef2`), nella cartella `apk/` della release v.8.4.3; non è distribuito nel repository. Nella 3.3.6 tutte le skill generate dal configuratore (istruzioni operative, squadre di agenti, procedura guidata) hanno una descrizione entro il limite di 200 caratteri di claude.ai. Le versioni 3.3.4 (release v.8.4.1) e 3.3.5 (release v.8.4.2) sono superate. Della versione 3.3.3, che contiene la v.8.3, resta il file `v.8.3/apk/ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`). Per installare un file di installazione su un dispositivo Android:
+Della versione 3.3.7 dell'app, che contiene la skill e il nucleo della v.8.4, esiste un file di installazione compilato il 6 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-3.3.7-debug.apk` (6.538.280 byte, firma di debug, impronta SHA-256 `600f92dcef86f1a30e718e1dd72d6cfedb32c0e3a8b495b38670ea3cb0219b59`), nella cartella `apk/` della release v.8.4.4; non è distribuito nel repository. Nella 3.3.7 tutte le skill generate dal configuratore (istruzioni operative, squadre di agenti, procedura guidata e skill del plugin per Claude Code) hanno una descrizione entro il limite di 200 caratteri di claude.ai. Le versioni 3.3.4 (release v.8.4.1), 3.3.5 (release v.8.4.2) e 3.3.6 (release v.8.4.3) sono superate. Della versione 3.3.3, che contiene la v.8.3, resta il file `v.8.3/apk/ConfiguratoreIstruzioniOperative-3.3.3-debug.apk` (SHA-256 `b3211adc1a912a8024d7e4870a7d301cf558efb9cd9847a465bc861d9823cee0`). Per installare un file di installazione su un dispositivo Android:
 
 1. Copia il file sul dispositivo, per esempio con un cavo USB o da una cartella condivisa.
 2. Confronta l'impronta del file con quella riportata sopra, se hai uno strumento per calcolarla.
 3. Apri il file dal gestore dei file del dispositivo. Android chiede di consentire l'installazione di app da questa origine: il consenso si dà dalle impostazioni che il sistema propone in quel momento, e si può revocare dopo l'installazione.
 4. Conferma l'installazione e apri l'app «Configuratore Istruzioni Operative».
 
-Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato la 3.3.3 con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 3.3.6 e la versione 3.3.6, non il suo funzionamento su un dispositivo.
+Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato la 3.3.3 con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 3.3.7 e la versione 3.3.7, non il suo funzionamento su un dispositivo.
 
 ---
 
@@ -515,6 +515,6 @@ Il glossario completo è nel modulo 11 della skill.
 
 **Che cosa è stato verificato.** I numeri del manuale (caratteri del nucleo, pesi dei moduli, profili di caricamento) sono ricavati dai file della release nel momento della costruzione. Le verifiche automatiche della release controllano i file: presenza di ogni regola, coerenza delle versioni, tabella dei pesi, limite del nucleo, assenza di perdite rispetto alle versioni storiche.
 
-**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: la versione 3.3.3 non è stata compilata; della versione 3.3.2 compilata sono state verificate esistenza e impronta del file, non il funzionamento su un dispositivo.
+**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: della versione 3.3.7 compilata sono stati verificati l'impronta del file, la versione dichiarata e l'identità della pagina interna con il file `01_configuratore-istruzioni.html`, non il funzionamento su un dispositivo.
 
-**Validità.** Il manuale descrive la release v.8.4.3 del 6 dicembre 2026, che ha la skill e il nucleo della v.8.4 e il configuratore 3.3.6. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
+**Validità.** Il manuale descrive la release v.8.4.4 del 6 dicembre 2026, che ha la skill e il nucleo della v.8.4 e il configuratore 3.3.7. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
