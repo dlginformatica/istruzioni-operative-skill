@@ -1,4 +1,4 @@
-<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.4. Data: 5 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
+<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.5. Data: 8 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
 
 ## Pacchetto P3 nella formulazione del corpus core v.6.4
 
@@ -55,3 +55,7 @@ La v.8.3 non cambia il testo di alcuna regola né la collocazione del dettaglio.
 ## Nota di migrazione v.8.3 → v.8.4
 
 La v.8.4 non cambia il testo di alcuna regola né la collocazione del dettaglio. Accorcia la descrizione della skill (campo `description` di `SKILL.md`) entro 200 caratteri, il limite indicato dal centro assistenza di Claude per le skill caricate nell'account; le condizioni di invocazione restano nel corpo di `SKILL.md` e nel nucleo (CAR.1–CAR.6). Chi ha installato la skill v.8.3 sostituisce l'intera cartella della skill e il nucleo del progetto, perché le due versioni devono coincidere. Richiesta dell'utente del 5 dicembre 2026.
+
+## Nota di migrazione v.8.4 → v.8.5
+
+La v.8.5 non cambia il testo di alcuna regola né la collocazione del dettaglio. Porta nella skill, come modulo a condizione 17, il manuale di installazione, impiego nei progetti e principio di funzionamento, che dalla v.8.3 alla v.8.4 stava fuori dai moduli e non veniva caricato nei thread: l'assistente lo legge per intero quando l'utente chiede come si installa, si verifica, si aggiorna o si usa il sistema, e non all'inizio di ogni thread. Il manuale descrive e non prescrive: in caso di divergenza prevalgono il nucleo e i moduli 01–16. La descrizione della skill (campo `description` di `SKILL.md`) è riscritta con la dicitura «Da invocare a inizio thread» e resta entro 200 caratteri. Nel nucleo l'indicazione dei moduli passa da «01–16» a «01–17» e CAR.2 nomina il modulo 17; le condizioni degli altri moduli sono abbreviate nella forma, non nel contenuto, per restare entro il limite di 16.000 caratteri. Chi ha installato la skill v.8.4 sostituisce l'intera cartella della skill e il nucleo del progetto, perché le due versioni devono coincidere. Decisioni dell'utente dell'8 dicembre 2026.

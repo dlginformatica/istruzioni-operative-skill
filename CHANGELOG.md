@@ -49,3 +49,11 @@ Descrizione della skill accorciata da 575 a 186 caratteri, entro il limite di 20
 - Nuovi file `MANUALE.pdf` e `MANUALE.docx`: il manuale della release v.8.4.4 impaginato in formato A4, 22 pagine, con frontespizio, sommario e segnalibri. Il testo è quello di `MANUALE.md`.
 - Nuova cartella `tools/manuale/` con lo strumento che li rigenera.
 - La skill e il file `VERSION` non cambiano: versione 8.4.
+
+## 8.5 — 8 dicembre 2026
+
+- Nuovo modulo a condizione `references/17_manuale-installazione-impiego-funzionamento.md`: il manuale entra nella skill e viene letto quando l'utente chiede come si installa, si verifica, si aggiorna o si usa il sistema. Descrive e non prescrive: in caso di divergenza prevalgono il nucleo e i moduli 01–16.
+- Descrizione della skill riscritta con la dicitura «Da invocare a inizio thread»: 188 caratteri.
+- `SKILL.md`: riga del modulo 17 nella tabella dei moduli e in quella dei pesi, nuovo profilo di caricamento; `scripts/conta_token.py`: condizione del modulo 17; modulo 00: riga di indice; modulo 12: nota di migrazione v.8.4 → v.8.5.
+- `MANUALE.md`, `MANUALE.pdf` e `MANUALE.docx` aggiornati alla versione 8.5; `README.md` aggiornato.
+- Nessuna modifica al testo delle regole. Numero di versione 8.5 in `VERSION`, `SKILL.md`, intestazioni dei moduli e nucleo.

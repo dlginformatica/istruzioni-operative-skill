@@ -16,7 +16,7 @@ Due metodi, sempre dichiarati nell'uscita:
 Esempi:
   python conta_token.py                          preventivo dei soli moduli base
   python conta_token.py --moduli 08 --prompt richiesta.txt
-  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.4.md
+  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.5.md
   python conta_token.py --tutti --json
   python conta_token.py --tabella                tabella dei pesi in Markdown (per SKILL.md)
 
@@ -40,6 +40,7 @@ CONDIZIONI = {
     "12": "pacchetto di dominio attivo",
     "13": "note tecniche (DOCX con pandoc, header YAML, cache del filesystem)",
     "14": "testo storico v.4.0 di R29 e R30: dubbio non risolto dal modulo 01, profili",
+    "17": "manuale: domande su installazione, verifica, aggiornamento o uso del sistema",
 }
 CPT_DEFAULT, CPT_MIN, CPT_MAX = 3.0, 2.5, 3.5
 FINESTRA_DEFAULT, SOGLIA_DEFAULT = 200000, 60000
