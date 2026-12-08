@@ -4,7 +4,7 @@ Skill per Claude con il riferimento integrale delle istruzioni operative v.8.4: 
 
 Versione: 8.4 (file `VERSION`). Data: 5 dicembre 2026. Classificazione: PUBBLICO.
 
-Il file [`MANUALE.md`](MANUALE.md) spiega per esteso il principio di funzionamento, l'installazione e l'impiego nei progetti.
+Il file [`MANUALE.md`](MANUALE.md) spiega per esteso il principio di funzionamento, l'installazione e l'impiego nei progetti. È disponibile anche impaginato, in [PDF](MANUALE.pdf) e in [Word](MANUALE.docx).
 
 ## A che cosa serve
 
@@ -35,6 +35,8 @@ La prima risposta di ogni thread si apre con la riga «Corpus v.8.4 caricato: mo
 | `dist/istruzioni-operative.zip` | La stessa skill, pronta per il caricamento nell'account |
 | `VERSION` | Versione del repository, uguale a quella della skill |
 | `MANUALE.md` | Manuale di installazione, impiego nei progetti e principio di funzionamento |
+| `MANUALE.pdf`, `MANUALE.docx` | Lo stesso manuale impaginato (A4, sommario con numeri di pagina), generato da `MANUALE.md` |
+| `tools/manuale/` | Strumento che rigenera il manuale impaginato |
 | `CHANGELOG.md` | Storia delle versioni |
 | `LICENSE` | Testo della licenza CC BY 4.0 |
 
@@ -54,6 +56,8 @@ In tutti i casi incolla il nucleo v.8.4 nelle istruzioni del Progetto: senza il 
 - Con la via 1 l'aggiornamento arriva con il commit successivo e vale per i thread aperti dopo. Con le vie 2 e 3 va sostituita la copia installata con il nuovo zip o con la nuova cartella.
 - Nucleo e skill si aggiornano insieme.
 - I moduli non si modificano a mano: riproducono il testo delle regole del corpus v.6.4, con il dettaglio operativo recuperato dalla v.4.0 e dalla v.1.2, e cambiano solo con una nuova release del corpus.
+
+**Manuale impaginato.** `MANUALE.pdf` e `MANUALE.docx` non si modificano a mano: si corregge `MANUALE.md` e si rigenerano con `python tools/manuale/impagina_manuale.py MANUALE.md . --nome MANUALE`. Occorrono Python 3 con il pacchetto `python-docx`, pandoc e LibreOffice. Lo strumento è stato provato in Linux, non in Windows. Nel frontespizio è scritta l'impronta SHA-256 del `MANUALE.md` da cui il documento è stato generato, calcolata sul file con fine riga LF.
 
 ## Limiti
 

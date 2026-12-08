@@ -43,3 +43,9 @@ Prima versione pubblicata in questo repository.
 ## 8.4 — 5 dicembre 2026
 
 Descrizione della skill accorciata da 575 a 186 caratteri, entro il limite di 200 del centro assistenza. Numero di versione 8.4 in `VERSION`, `SKILL.md`, intestazioni dei moduli e nucleo; nota di migrazione nel modulo 12; tabella dei pesi di `SKILL.md` aggiornata. Nessuna regola modificata.
+
+## Manuale impaginato — 7 dicembre 2026
+
+- Nuovi file `MANUALE.pdf` e `MANUALE.docx`: il manuale della release v.8.4.4 impaginato in formato A4, 22 pagine, con frontespizio, sommario e segnalibri. Il testo è quello di `MANUALE.md`.
+- Nuova cartella `tools/manuale/` con lo strumento che li rigenera.
+- La skill e il file `VERSION` non cambiano: versione 8.4.
