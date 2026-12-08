@@ -1,6 +1,6 @@
-<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.4. Data: 5 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8. -->
+<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.5. Data: 8 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8; dalla v.8.5 l'indice comprende il modulo 17, che è il manuale e non contiene testo di regole. -->
 
-# RIFERIMENTO INTEGRALE v.8.4 — INDICE DEI MODULI
+# RIFERIMENTO INTEGRALE v.8.5 — INDICE DEI MODULI
 
 Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, diviso in moduli a caricamento dinamico, e dalla v.8.0 vi aggiunge il dettaglio operativo recuperato dal corpus esteso v.4.0 e dalla v.1.2 (sezioni «dettaglio operativo» dei moduli 02, 03, 04 e 10, modulo 13). Il nucleo incollato nelle istruzioni del progetto rinvia ai moduli con il segno «→ NN».
 
@@ -23,6 +23,7 @@ Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, di
 | `14_testo-storico-v4.0-r29-r30.md` | Testo storico v.4.0 di premessa, default operativi, R29, R30 e clausole finali (non prevale sul testo in vigore) |
 | `15_dettaglio-governance-workflow-l2.md` | Dettaglio operativo di R0–R4, R10, R12, R13, R51 (regole attive da L2; dalla v.8.1 fuori dai moduli base) |
 | `16_dettaglio-revisione-forma-skill-l2.md` | Dettaglio operativo di R14, R15, R16, R20, R24, R26 (regole attive da L2; dalla v.8.1 fuori dai moduli base) |
+| `17_manuale-installazione-impiego-funzionamento.md` | Manuale di installazione, impiego nei progetti e principio di funzionamento (dalla v.8.5; descrive e non prescrive: in caso di divergenza prevalgono il nucleo e i moduli 01–16) |
 
 ---
 
