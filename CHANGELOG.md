@@ -57,3 +57,11 @@ Descrizione della skill accorciata da 575 a 186 caratteri, entro il limite di 20
 - `SKILL.md`: riga del modulo 17 nella tabella dei moduli e in quella dei pesi, nuovo profilo di caricamento; `scripts/conta_token.py`: condizione del modulo 17; modulo 00: riga di indice; modulo 12: nota di migrazione v.8.4 → v.8.5.
 - `MANUALE.md`, `MANUALE.pdf` e `MANUALE.docx` aggiornati alla versione 8.5; `README.md` aggiornato.
 - Nessuna modifica al testo delle regole. Numero di versione 8.5 in `VERSION`, `SKILL.md`, intestazioni dei moduli e nucleo.
+
+## 8.5.1 — 9 dicembre 2026
+
+- Numero di versione unico: skill, nucleo, configuratore e app portano 8.5.1.
+- Confezione unica della skill: nuovi file `IDENTITA.md` e `.claude-plugin/plugin.json`; intestazione di `SKILL.md` con licenza (CC-BY-4.0) e versione.
+- Nucleo: in CAR.3 il rinvio «(file `VERSION`)» diventa «(`VERSION`)», per restare entro 16.000 caratteri.
+- Modulo 12: nota di migrazione v.8.5 → v.8.5.1. Manuale (modulo 17, `MANUALE.md`, `MANUALE.pdf`, `MANUALE.docx`) aggiornato alla 8.5.1.
+- Nessuna modifica al testo delle regole.

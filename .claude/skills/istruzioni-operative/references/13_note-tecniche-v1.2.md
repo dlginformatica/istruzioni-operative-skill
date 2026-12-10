@@ -1,4 +1,4 @@
-<!-- Titolo: Note tecniche recuperate dalla v.1.2. Versione: 8.5. Data: 8 dicembre 2026. Autori: utente (testo delle regole della v.1.2), assistente Claude (selezione e note). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: `CLAUDE_v1.2_integrato.md` (v.1.2, 29 maggio 2026), testo riprodotto senza modifiche salvo dove indicato. -->
+<!-- Titolo: Note tecniche recuperate dalla v.1.2. Versione: 8.5.1. Data: 9 dicembre 2026. Autori: utente (testo delle regole della v.1.2), assistente Claude (selezione e note). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: `CLAUDE_v1.2_integrato.md` (v.1.2, 29 maggio 2026), testo riprodotto senza modifiche salvo dove indicato. -->
 
 # NOTE TECNICHE RECUPERATE DALLA v.1.2
 

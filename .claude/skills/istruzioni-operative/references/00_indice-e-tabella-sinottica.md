@@ -1,6 +1,6 @@
-<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.5. Data: 8 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8; dalla v.8.5 l'indice comprende il modulo 17, che è il manuale e non contiene testo di regole. -->
+<!-- Titolo: Indice dei moduli e tabella sinottica. Versione: 8.5.1. Data: 9 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus esteso v.6.4 (SHA-256 6f9019b35365400fe5d92df310602f6bfba701408de067ea71dc89232057bf13), testo riprodotto senza modifiche. Dalla v.8.0 l'indice e la tabella sinottica comprendono i moduli 13 e 14, le regole R51 e R52 e il pacchetto P8; dalla v.8.5 l'indice comprende il modulo 17, che è il manuale e non contiene testo di regole. -->
 
-# RIFERIMENTO INTEGRALE v.8.5 — INDICE DEI MODULI
+# RIFERIMENTO INTEGRALE v.8.5.1 — INDICE DEI MODULI
 
 Il riferimento integrale riproduce senza modifiche il testo del corpus v.6.4, diviso in moduli a caricamento dinamico, e dalla v.8.0 vi aggiunge il dettaglio operativo recuperato dal corpus esteso v.4.0 e dalla v.1.2 (sezioni «dettaglio operativo» dei moduli 02, 03, 04 e 10, modulo 13). Il nucleo incollato nelle istruzioni del progetto rinvia ai moduli con il segno «→ NN».
 
