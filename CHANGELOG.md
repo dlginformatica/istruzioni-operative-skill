@@ -65,3 +65,10 @@ Descrizione della skill accorciata da 575 a 186 caratteri, entro il limite di 20
 - Nucleo: in CAR.3 il rinvio «(file `VERSION`)» diventa «(`VERSION`)», per restare entro 16.000 caratteri.
 - Modulo 12: nota di migrazione v.8.5 → v.8.5.1. Manuale (modulo 17, `MANUALE.md`, `MANUALE.pdf`, `MANUALE.docx`) aggiornato alla 8.5.1.
 - Nessuna modifica al testo delle regole.
+
+## 8.5.2 — 10 dicembre 2026
+
+- Zip della skill per l'account (`dist/istruzioni-operative.zip`) senza `.claude-plugin/plugin.json`, che claude.ai rifiuta («A skill cannot contain a plugin manifest»). Il file resta nella cartella della skill.
+- Manuale (modulo 17, `MANUALE.md`, `MANUALE.pdf`, `MANUALE.docx`): requisito dell'esecuzione del codice, avvertenza sullo zip rifiutato, due righe nella tabella dei problemi tipici, versione 8.5.2.
+- Modulo 12: nota di migrazione v.8.5.1 → v.8.5.2. Numero di versione 8.5.2 in `VERSION`, `SKILL.md`, `IDENTITA.md`, `plugin.json`, intestazioni dei moduli e nucleo.
+- Nessuna modifica al testo delle regole.

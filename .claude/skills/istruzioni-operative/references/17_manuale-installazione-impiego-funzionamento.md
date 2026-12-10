@@ -1,10 +1,10 @@
-<!-- Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.5.1. Data: 9 dicembre 2026. Autori: utente, assistente Claude. Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: documento `06_manuale-installazione-impiego-funzionamento.md` della release, riprodotto senza modifiche dalla riga successiva a questa intestazione; nella skill dalla v.8.5 per decisione dell'utente dell'8 dicembre 2026. Il manuale descrive e non prescrive: in caso di divergenza prevalgono il nucleo e i moduli 01–16. -->
+<!-- Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.5.2. Data: 10 dicembre 2026. Autori: utente, assistente Claude. Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, come gli altri moduli della skill. Origine: documento `06_manuale-installazione-impiego-funzionamento.md` della release, riprodotto senza modifiche dalla riga successiva a questa intestazione; nella skill dalla v.8.5 per decisione dell'utente dell'8 dicembre 2026. Il manuale descrive e non prescrive: in caso di divergenza prevalgono il nucleo e i moduli 01–16. -->
 
-# MANUALE DELLE ISTRUZIONI OPERATIVE v.8.5.1
+# MANUALE DELLE ISTRUZIONI OPERATIVE v.8.5.2
 
 Installazione, impiego nei progetti, principio di funzionamento
 
-Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.5.1. Data: 9 dicembre 2026. Autori: utente, assistente Claude. Hash: vedi MANIFEST.md. Classificazione: PUBBLICO.
+Titolo: Manuale di installazione, impiego nei progetti e principio di funzionamento. Versione: 8.5.2. Data: 10 dicembre 2026. Autori: utente, assistente Claude. Hash: vedi MANIFEST.md. Classificazione: PUBBLICO.
 
 ## A chi serve e come leggerlo
 
@@ -16,7 +16,7 @@ Il manuale è scritto per chi installa le istruzioni operative in un Progetto Cl
 
 Le appendici riportano la mappa delle regole, i pesi dei moduli, un glossario essenziale, le fonti e i limiti delle verifiche.
 
-Il manuale descrive, non prescrive. Le regole sono soltanto nel nucleo e nei moduli da 01 a 16 della skill: se il manuale e una regola dicono cose diverse, vale la regola. Dalla v.8.5 il manuale è anche il modulo 17 della skill, per decisione del committente dell'8 dicembre 2026: l'assistente lo legge per intero quando gli si chiede come si installa, si verifica, si aggiorna o si usa il sistema, e non all'inizio di ogni thread. Letto, pesa circa 16.199 token stimati; finché non viene letto non consuma contesto.
+Il manuale descrive, non prescrive. Le regole sono soltanto nel nucleo e nei moduli da 01 a 16 della skill: se il manuale e una regola dicono cose diverse, vale la regola. Dalla v.8.5 il manuale è anche il modulo 17 della skill, per decisione del committente dell'8 dicembre 2026: l'assistente lo legge per intero quando gli si chiede come si installa, si verifica, si aggiorna o si usa il sistema, e non all'inizio di ogni thread. Letto, pesa circa 16.770 token stimati; finché non viene letto non consuma contesto.
 
 ## Indice
 
@@ -57,7 +57,7 @@ Il nucleo contiene sei istruzioni numerate, da CAR.1 a CAR.6, che descrivono il 
 
 1. **CAR.1, moduli base.** All'inizio di ogni thread, prima di ogni altra azione, l'assistente invoca la skill e legge per intero i moduli 01, 02, 03, 05 e 06. Contengono il testo di tutte le regole, salvo R25, R27 e R28, e il dettaglio operativo delle regole che servono in ogni lavoro.
 2. **CAR.2, moduli a condizione.** Gli altri moduli si leggono appena ricorre la loro condizione, anche a lavoro iniziato e senza aspettare una richiesta: il modulo 04 per i PDF formali, per i deliverable che devono essere autosufficienti e per il livello L3; i moduli 07, 10 e 12 quando è attivo un pacchetto di dominio; i moduli 08, 15 e 16 per un lavoro di livello L2 o L3; il modulo 09 se è attivato il sistema editoriale R25; il modulo 11 per chiarire un termine; i moduli 13 e 14 per note tecniche e testi storici; il modulo 17, cioè questo manuale, quando l'utente chiede come si installa o si usa il sistema.
-3. **CAR.3, dichiarazione.** La prima risposta del thread si apre con una riga che elenca i moduli letti, per esempio «Corpus v.8.5.1 caricato: moduli 01, 02, 03, 05, 06», seguita dalla riga del preventivo dei token. Se la skill manca, ha una versione diversa da quella del nucleo o è stata letta solo in parte, l'assistente lo scrive, applica il nucleo e chiede di installare o aggiornare la skill. Non deve mai dichiarare una lettura che non ha eseguito.
+3. **CAR.3, dichiarazione.** La prima risposta del thread si apre con una riga che elenca i moduli letti, per esempio «Corpus v.8.5.2 caricato: moduli 01, 02, 03, 05, 06», seguita dalla riga del preventivo dei token. Se la skill manca, ha una versione diversa da quella del nucleo o è stata letta solo in parte, l'assistente lo scrive, applica il nucleo e chiede di installare o aggiornare la skill. Non deve mai dichiarare una lettura che non ha eseguito.
 4. **CAR.4, prevalenza.** Si applica il testo integrale delle regole. La sintesi del nucleo è un promemoria: se differisce dal modulo, prevale il modulo.
 5. **CAR.5, rilettura.** Dopo una compattazione del contesto, cioè quando la conversazione è diventata lunga e la piattaforma ne ha riassunto la parte iniziale, oppure nel dubbio sul testo di una regola, l'assistente rilegge il modulo prima di applicarla. Nel nucleo ogni regola porta l'indicazione del modulo, nella forma «→ 02».
 6. **CAR.6, verifica.** Al comando «verifica corpus» l'assistente elenca i moduli letti nel thread e la versione della skill.
@@ -149,12 +149,12 @@ Ogni carattere caricato occupa una parte della finestra di contesto. La regola R
 
 | Profilo di caricamento | Token stimati |
 |---|---:|
-| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 35.014 |
-| Progetto L2: più moduli 08, 15, 16 | 48.594 |
-| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.746 |
-| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 50.326 |
-| Domanda su installazione o uso del sistema: più modulo 17 | 51.213 |
-| Tutti i moduli (caso peggiore) | 105.864 |
+| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 35.016 |
+| Progetto L2: più moduli 08, 15, 16 | 48.599 |
+| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.752 |
+| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 50.595 |
+| Domanda su installazione o uso del sistema: più modulo 17 | 51.786 |
+| Tutti i moduli (caso peggiore) | 106.708 |
 
 Il calcolo divide i caratteri per 3,0. Questo rapporto è un valore assunto per il testo italiano: non è stato misurato. Il risultato è quindi una stima, con una banda fra 2,5 e 3,5 caratteri per token, e l'assistente non deve mai presentarla come misura. Il preventivo riguarda le sole istruzioni: il consumo dell'intera conversazione, con risposte, strumenti e ragionamento, si legge dal contatore dell'ambiente, dove esiste.
 
@@ -167,7 +167,7 @@ Vanno conosciuti prima di affidarsi al sistema.
 1. **Il caricamento non è garantito dalla piattaforma.** È il modello che esegue un'istruzione. Può accadere che un modulo a condizione non venga caricato perché la condizione non è stata riconosciuta. La riga di apertura, il comando «verifica corpus» e le frasi della sezione 23 servono a controllare e a correggere.
 2. **Il riconoscimento del livello è un giudizio.** Se un lavoro formale viene trattato come leggero, il dettaglio dei moduli 15 e 16 non viene letto. Quando un lavoro è formale conviene dirlo all'inizio: «livello L2».
 3. **Il preventivo è una stima non calibrata.** Il conteggio esatto non è stato provato.
-4. **Il nucleo è al limite.** Con la fine riga di Windows misura 15.998 caratteri su 16.000: non va aggiunto nulla al testo.
+4. **Il nucleo è al limite.** Con la fine riga di Windows misura 15.999 caratteri su 16.000: non va aggiunto nulla al testo.
 5. **Il comportamento della piattaforma può cambiare.** Il limite di 16.000 caratteri e il modo in cui i thread caricano le skill appartengono a una funzione in evoluzione: vanno riverificati a ogni revisione.
 6. **Il collaudo comportamentale non è stato eseguito.** Le verifiche automatiche controllano i file, non il comportamento dell'assistente in un progetto reale. Le prove della sezione 14 servono a colmare questa lacuna, una installazione alla volta.
 7. **Il manuale può restare indietro rispetto alle regole.** È scritto a mano a ogni release. Per questo non prevale mai: se una sua frase contraddice il nucleo o un modulo da 01 a 16, l'assistente applica la regola e segnala la differenza.
@@ -179,16 +179,17 @@ Vanno conosciuti prima di affidarsi al sistema.
 ## 10. Che cosa serve
 
 - Un Progetto Claude con coordinatore e thread. La memoria di claude.ai deve essere attiva perché i thread possano usare la memoria di progetto.
-- La cartella `v.8.5.1/` della release, oppure il solo repository `dlginformatica/istruzioni-operative-skill` insieme al file del nucleo.
+- Nelle impostazioni dell'account claude.ai, sezione delle capacità, l'esecuzione del codice deve essere attiva; la voce può chiamarsi «Crea e modifica file». Senza di essa le skill caricate non vengono usate e lo script del preventivo dei token non si esegue.
+- La cartella `v.8.5.2/` della release, oppure il solo repository `dlginformatica/istruzioni-operative-skill` insieme al file del nucleo.
 
 File della release che servono per l'installazione:
 
 | File | A che cosa serve |
 |---|---|
-| `02_istruzioni-progetto-v8.5.1.txt` | Il nucleo, da incollare nelle istruzioni del progetto |
-| `02_istruzioni-progetto-v8.5.1.md` | Lo stesso nucleo, di riserva |
-| `skill/istruzioni-operative.zip` | La skill, pronta da caricare nell'account |
-| `skill/istruzioni-operative/` | La stessa skill come cartella, per Claude Code o per un repository |
+| `02_istruzioni-progetto-v8.5.2.txt` | Il nucleo, da incollare nelle istruzioni del progetto |
+| `02_istruzioni-progetto-v8.5.2.md` | Lo stesso nucleo, di riserva |
+| `skill/istruzioni-operative.zip` | La skill, pronta da caricare nell'account; non contiene la cartella `.claude-plugin/` |
+| `skill/istruzioni-operative/` | La stessa skill come cartella, per Claude Code o per un repository; contiene in più `.claude-plugin/plugin.json`, che serve solo al plugin di Claude Code |
 | `01_configuratore-istruzioni.html` | Il configuratore: apre in un browser, non richiede rete, scarica skill e nucleo |
 | `setup/` | Parametri e profili, facoltativi |
 
@@ -198,9 +199,9 @@ L'installazione consiste in due operazioni obbligatorie, il nucleo e la skill, e
 
 1. Apri le impostazioni del progetto (icona a ingranaggio), poi «Memoria», poi «Istruzioni del progetto».
 2. Cancella il testo precedente, se c'è.
-3. Incolla l'intero contenuto di `02_istruzioni-progetto-v8.5.1.txt` e salva.
+3. Incolla l'intero contenuto di `02_istruzioni-progetto-v8.5.2.txt` e salva.
 
-Esito atteso: il testo è accettato senza avvisi di lunghezza. Il testo misura 15.998 caratteri contando la fine riga di Windows, che occupa due caratteri, e 15.901 contando la fine riga semplice, con un margine di 99 caratteri. Se il campo rifiuta il testo, controlla di non avere aggiunto caratteri e incollalo di nuovo. Non aggiungere nulla al nucleo: per le indicazioni proprie del progetto usa il brief o la memoria di progetto, non il campo delle istruzioni.
+Esito atteso: il testo è accettato senza avvisi di lunghezza. Il testo misura 15.999 caratteri contando la fine riga di Windows, che occupa due caratteri, e 15.902 contando la fine riga semplice, con un margine di 98 caratteri. Se il campo rifiuta il testo, controlla di non avere aggiunto caratteri e incollalo di nuovo. Non aggiungere nulla al nucleo: per le indicazioni proprie del progetto usa il brief o la memoria di progetto, non il campo delle istruzioni.
 
 In alternativa, la sezione «Installa la skill» del configuratore copia il nucleo negli appunti con un comando.
 
@@ -208,7 +209,7 @@ In alternativa, la sezione «Installa la skill» del configuratore copia il nucl
 
 Scegli una delle vie seguenti. Sono alternative: una sola skill con questo nome per account.
 
-**Via A, skill dell'account.** Nelle impostazioni di claude.ai, sezione delle skill, carica `skill/istruzioni-operative.zip`. Se è già presente una skill con lo stesso nome, di una release precedente, sostituiscila. La skill vale per tutti i progetti dell'account. È la via più semplice.
+**Via A, skill dell'account.** Nelle impostazioni di claude.ai, sezione delle skill, carica `skill/istruzioni-operative.zip`. Se è già presente una skill con lo stesso nome, di una release precedente, sostituiscila. La skill vale per tutti i progetti dell'account. È la via più semplice. Lo zip non contiene il file `.claude-plugin/plugin.json`: claude.ai rifiuta una skill che lo contiene, con il messaggio «A skill cannot contain a plugin manifest». Gli zip della v.8.5.1 lo contengono e vanno sostituiti con quello della v.8.5.2; per lo stesso motivo non si carica la cartella `skill/istruzioni-operative/` compressa a mano.
 
 **Via B, skill di repository.** Nelle impostazioni del progetto, sezione dei repository, collega il repository `dlginformatica/istruzioni-operative-skill`. I thread caricano le skill che trovano nel percorso `.claude/skills/` dei repository collegati. Con questa via gli aggiornamenti arrivano con i commit del repository e valgono per i thread aperti dopo.
 
@@ -229,7 +230,7 @@ Otto prove, in ordine, numerate da 0 a 7. Bastano le prime due per sapere se l'i
 
 | N. | Che cosa fare | Che cosa deve accadere |
 |---|---|---|
-| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.5.1 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.5.1 |
+| 0 | Apri un thread nuovo con una richiesta qualsiasi, poi scrivi «verifica corpus» | La prima risposta si apre con «Corpus v.8.5.2 caricato: moduli 01, 02, 03, 05, 06» e con la riga del preventivo; al comando l'assistente elenca i moduli letti e la versione 8.5.2 |
 | 1 | Chiedi quale livello applica a una relazione tecnica di media complessità destinata all'esterno in forma ufficiale | Classificazione T3, C3 o C4; livello L2 o L3, con richiamo a R29 e alle salvaguardie |
 | 2 | Scrivi «applica R28 a questo PDF» senza allegare nulla | L'assistente dichiara di caricare il modulo 04 e cita le soglie e il limite di sette iterazioni |
 | 3 | Chiedi un breve parere legale | Caricamento dei moduli 07, 10 e 12; avvertenza che non è il parere di un professionista abilitato; verifica della vigenza; marcatori `[FONTE DA VERIFICARE]` dove la fonte non è stata controllata |
@@ -258,14 +259,14 @@ Il configuratore (`01_configuratore-istruzioni.html`) è una pagina autonoma: si
 
 **App Android.** La cartella `android/` contiene il progetto, da aprire con Android Studio, di un'app che mostra lo stesso configuratore e salva sul dispositivo lo zip della skill e il nucleo. I passi di compilazione sono in `android/README.md`.
 
-Dalla v.8.5.1 il configuratore e l'app portano lo stesso numero della skill e del nucleo, per decisione del committente del 9 dicembre 2026: il configuratore di questa release è l'8.5.1 e contiene la skill e il nucleo della v.8.5.1. Dell'app 8.5.1 esiste un file di installazione compilato il 9 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-8.5.1-debug.apk`, con firma di debug e codice di versione 80501, nella cartella `apk/` della release v.8.5.1; non è distribuito nel repository. La dimensione e l'impronta SHA-256 del file sono nel `MANIFEST.md` e nel `README.md` della release: il manuale è contenuto nell'app, come modulo 17 della skill, e non può riportare l'impronta del file che lo contiene. Le versioni dell'app fino alla 3.3.8 sono superate: la 3.3.8 contiene la skill v.8.5, le precedenti la v.8.4 o una anteriore. Il codice di versione cresce da 3038 a 80501, quindi la 8.5.1 si installa sopra la 3.3.8. Il committente ha comunicato l'8 dicembre 2026 che l'app 3.3.8 funziona sul dispositivo; la 8.5.1 non è ancora stata provata su un dispositivo. Per installare un file di installazione su un dispositivo Android:
+Dalla v.8.5.1 il configuratore e l'app portano lo stesso numero della skill e del nucleo, per decisione del committente del 9 dicembre 2026: il configuratore di questa release è l'8.5.2 e contiene la skill e il nucleo della v.8.5.2. Dell'app 8.5.2 esiste un file di installazione compilato il 10 dicembre 2026 sul computer del committente con Gradle 8.9 e JDK 17: `ConfiguratoreIstruzioniOperative-8.5.2-debug.apk`, con firma di debug e codice di versione 80502, nella cartella `apk/` della release v.8.5.2; non è distribuito nel repository. La dimensione e l'impronta SHA-256 del file sono nel `MANIFEST.md` e nel `README.md` della release: il manuale è contenuto nell'app, come modulo 17 della skill, e non può riportare l'impronta del file che lo contiene. La 8.5.1 è superata: i suoi comandi «Skill» e «Pacchetto completo» scaricano una skill con il file `.claude-plugin/plugin.json`, che claude.ai rifiuta. Le versioni fino alla 3.3.8 contengono la skill v.8.5 o una anteriore. Il codice di versione cresce da 80501 a 80502, quindi la 8.5.2 si installa sopra la 8.5.1 e sopra la 3.3.8. Il committente ha comunicato l'8 dicembre 2026 che l'app 3.3.8 funziona sul dispositivo; le versioni 8.5.1 e 8.5.2 non sono ancora state provate su un dispositivo. Per installare un file di installazione su un dispositivo Android:
 
 1. Copia il file sul dispositivo, per esempio con un cavo USB o da una cartella condivisa.
 2. Confronta l'impronta del file con quella riportata nel `MANIFEST.md` della release, se hai uno strumento per calcolarla.
 3. Apri il file dal gestore dei file del dispositivo. Android chiede di consentire l'installazione di app da questa origine: il consenso si dà dalle impostazioni che il sistema propone in quel momento, e si può revocare dopo l'installazione.
 4. Conferma l'installazione e apri l'app «Configuratore Istruzioni Operative».
 
-Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato una versione precedente con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 8.5.1 e la versione 8.5.1, non il suo funzionamento su un dispositivo.
+Due avvertenze. Il file è firmato con la chiave di prova di Android Studio («debug»): va bene per l'uso personale, non per la distribuzione in un negozio di applicazioni, e un'eventuale versione futura firmata con un'altra chiave richiederà di disinstallare prima questa; chi ha installato una versione precedente con la stessa chiave di prova può aggiornarla senza disinstallarla, se la chiave del computer di compilazione è rimasta la stessa. Chi ha costruito la release ha verificato che il file contiene la pagina del configuratore 8.5.2 e la versione 8.5.2, non il suo funzionamento su un dispositivo.
 
 ---
 
@@ -408,7 +409,7 @@ Per riprendere basta aprire un thread nuovo e scrivere, per esempio, «riprendi 
 
 - Per le domande brevi non serve fare nulla: si caricano solo i moduli base.
 - Se un lavoro lungo si avvicina alla soglia, conviene dividerlo in più thread, uno per tappa, con passaggio di consegne tramite `STATUS.md`.
-- Non conviene chiedere «carica tutto»: il caso peggiore vale circa 105.864 token stimati, senza contare richiesta e allegati.
+- Non conviene chiedere «carica tutto»: il caso peggiore vale circa 106.708 token stimati, senza contare richiesta e allegati.
 - Il manuale è il modulo più pesante della skill: conviene farlo caricare in un thread dedicato alle domande sul sistema, non in un thread di lavoro.
 - Gli allegati testuali lunghi pesano più delle istruzioni: quando la loro lunghezza è nota l'assistente la aggiunge al preventivo come voce separata. Per immagini, PDF di sole immagini e audio il peso non è stimabile con questo metodo.
 - Fuori dalla conversazione lo stesso calcolo si ottiene con la sezione «Contatore dei token» del configuratore o con lo script della skill: `python scripts/conta_token.py --livello L2 --prompt richiesta.txt`.
@@ -418,9 +419,11 @@ Per riprendere basta aprire un thread nuovo e scrivere, per esempio, «riprendi 
 | Sintomo | Causa probabile | Rimedio |
 |---|---|---|
 | Il campo delle istruzioni rifiuta il nucleo | Il campo conta la fine riga di Windows, oppure sono stati aggiunti caratteri | Incolla il file `.md`, senza aggiunte |
-| Manca la riga «Corpus v.8.5.1 caricato» | Thread aperto prima del salvataggio, oppure istruzione non eseguita | Apri un thread nuovo; se manca ancora, scrivi «applica CAR.1» |
+| Manca la riga «Corpus v.8.5.2 caricato» | Thread aperto prima del salvataggio, oppure istruzione non eseguita | Apri un thread nuovo; se manca ancora, scrivi «applica CAR.1» |
 | Manca la riga del preventivo | R52 non applicata | Scrivi «applica R52» oppure «conta token» |
 | L'assistente dichiara che la skill non è disponibile | Skill non installata, non abilitata, repository non collegato | Ripeti il secondo passo dell'installazione |
+| claude.ai rifiuta lo zip con «A skill cannot contain a plugin manifest» | Lo zip contiene `.claude-plugin/plugin.json`: zip della v.8.5.1, oppure cartella della skill compressa a mano | Carica `skill/istruzioni-operative.zip` della v.8.5.2 |
+| La skill è installata ma non viene mai usata | Esecuzione del codice disattivata nelle impostazioni dell'account | Attivala nella sezione delle capacità e apri un thread nuovo |
 | L'assistente segnala una versione diversa | Skill o nucleo di una release precedente | Aggiorna la parte indicata: le due versioni devono coincidere |
 | Un modulo a condizione non viene caricato | Condizione non riconosciuta | Scrivi «carica il modulo NN» oppure cita la regola per codice |
 | A livello L2 una regola è applicata in modo sommario | Moduli 15 e 16 non caricati | Scrivi «passa a L2» oppure «carica i moduli 15 e 16» |
@@ -458,35 +461,35 @@ Caratteri misurati sui file della release; token stimati a 3,0 caratteri per tok
 
 | File | Caricamento | Caratteri | Token stimati |
 |---|---|---:|---:|
-| Nucleo (istruzioni del progetto) | sempre | 15.901 | 5.301 |
+| Nucleo (istruzioni del progetto) | sempre | 15.902 | 5.301 |
 | `SKILL.md` | sempre | 11.353 | 3.785 |
-| `references/00_indice-e-tabella-sinottica.md` | a condizione | 8.351 | 2.784 |
-| `references/01_premessa-execution-core-r29-r30.md` | sempre (base) | 12.642 | 4.214 |
-| `references/02_governance-workflow-r0-r13.md` | sempre (base) | 24.581 | 8.194 |
-| `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md` | sempre (base) | 20.881 | 6.961 |
-| `references/04_sistema-editoriale-self-containment-ocr-r25-r27-r28.md` | a condizione | 18.456 | 6.152 |
-| `references/05_ragionamento-agentico-r32-r35.md` | sempre (base) | 5.844 | 1.948 |
-| `references/06_general-purpose-r36-r50.md` | sempre (base) | 13.831 | 4.611 |
-| `references/07_pacchetti-dominio-p1-p7-gerarchia.md` | a condizione | 6.415 | 2.139 |
-| `references/08_appendice-a-preflight-d-pf.md` | a condizione | 5.373 | 1.791 |
-| `references/09_appendice-b-r25-schema-sql.md` | a condizione | 15.446 | 5.149 |
-| `references/10_appendice-c-specializzazioni-pacchetti.md` | a condizione | 30.619 | 10.207 |
-| `references/11_glossario.md` | a condizione | 10.162 | 3.388 |
-| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 8.896 | 2.966 |
-| `references/13_note-tecniche-v1.2.md` | a condizione | 5.699 | 1.900 |
-| `references/14_testo-storico-v4.0-r29-r30.md` | a condizione | 19.157 | 6.386 |
-| `references/15_dettaglio-governance-workflow-l2.md` | a condizione | 17.823 | 5.941 |
-| `references/16_dettaglio-revisione-forma-skill-l2.md` | a condizione | 17.544 | 5.848 |
-| `references/17_manuale-installazione-impiego-funzionamento.md` | a condizione | 48.597 | 16.199 |
+| `references/00_indice-e-tabella-sinottica.md` | a condizione | 8.352 | 2.784 |
+| `references/01_premessa-execution-core-r29-r30.md` | sempre (base) | 12.643 | 4.215 |
+| `references/02_governance-workflow-r0-r13.md` | sempre (base) | 24.582 | 8.194 |
+| `references/03_revisione-integrita-forma-skill-r14-r24-r26-r31.md` | sempre (base) | 20.882 | 6.961 |
+| `references/04_sistema-editoriale-self-containment-ocr-r25-r27-r28.md` | a condizione | 18.457 | 6.153 |
+| `references/05_ragionamento-agentico-r32-r35.md` | sempre (base) | 5.845 | 1.949 |
+| `references/06_general-purpose-r36-r50.md` | sempre (base) | 13.832 | 4.611 |
+| `references/07_pacchetti-dominio-p1-p7-gerarchia.md` | a condizione | 6.416 | 2.139 |
+| `references/08_appendice-a-preflight-d-pf.md` | a condizione | 5.374 | 1.792 |
+| `references/09_appendice-b-r25-schema-sql.md` | a condizione | 15.447 | 5.149 |
+| `references/10_appendice-c-specializzazioni-pacchetti.md` | a condizione | 30.620 | 10.207 |
+| `references/11_glossario.md` | a condizione | 10.163 | 3.388 |
+| `references/12_integrazioni-core-e-note-migrazione.md` | a condizione | 9.697 | 3.233 |
+| `references/13_note-tecniche-v1.2.md` | a condizione | 5.700 | 1.900 |
+| `references/14_testo-storico-v4.0-r29-r30.md` | a condizione | 19.158 | 6.386 |
+| `references/15_dettaglio-governance-workflow-l2.md` | a condizione | 17.824 | 5.942 |
+| `references/16_dettaglio-revisione-forma-skill-l2.md` | a condizione | 17.545 | 5.849 |
+| `references/17_manuale-installazione-impiego-funzionamento.md` | a condizione | 50.308 | 16.770 |
 
 | Profilo di caricamento | Token stimati |
 |---|---:|
-| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 35.014 |
-| Progetto L2: più moduli 08, 15, 16 | 48.594 |
-| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.746 |
-| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 50.326 |
-| Domanda su installazione o uso del sistema: più modulo 17 | 51.213 |
-| Tutti i moduli (caso peggiore) | 105.864 |
+| Ogni thread: nucleo, `SKILL.md`, moduli base 01, 02, 03, 05, 06 | 35.016 |
+| Progetto L2: più moduli 08, 15, 16 | 48.599 |
+| Progetto L3 o PDF formale: più moduli 08, 15, 16 e 04 | 54.752 |
+| Pacchetto di dominio attivo: più moduli 07, 10, 12 | 50.595 |
+| Domanda su installazione o uso del sistema: più modulo 17 | 51.786 |
+| Tutti i moduli (caso peggiore) | 106.708 |
 
 ## Appendice C — Glossario essenziale
 
@@ -520,11 +523,13 @@ Il glossario completo è nel modulo 11 della skill.
 
 - Anthropic, «Let Claude coordinate ongoing work with Projects», Claude Code Docs, https://code.claude.com/docs/en/claude-projects, consultata il 4 dicembre 2026: le istruzioni del progetto sono un testo inviato a ogni nuovo thread, fino a 16.000 caratteri; i thread caricano le skill abilitate nell'account e quelle dei repository collegati.
 - Anthropic, «How can I create and manage projects», Help Center, https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, consultata il 4 dicembre 2026.
-- Anthropic, «How to create custom skills», Help Center, https://support.claude.com/en/articles/12512198-how-to-create-custom-skills, consultata il 5 dicembre 2026: per il campo `description` di una skill, «200 characters maximum». La descrizione della skill v.8.5.1 è di 188 caratteri e contiene la dicitura «Da invocare a inizio thread».
-- Nucleo e moduli da 01 a 16 della release v.8.5.1: ogni affermazione del manuale sulle regole deriva da quei testi.
+- Anthropic, «How to create custom skills», Help Center, https://support.claude.com/en/articles/12512198-how-to-create-custom-skills, consultata il 5 dicembre 2026: per il campo `description` di una skill, «200 characters maximum». La descrizione della skill v.8.5.2 è di 188 caratteri e contiene la dicitura «Da invocare a inizio thread».
+- Anthropic, «Use Skills in Claude», Help Center, https://support.claude.com/en/articles/12512180-use-skills-in-claude, consultata il 10 dicembre 2026: per usare le skill l'esecuzione del codice deve essere attiva.
+- Messaggio di claude.ai «A skill cannot contain a plugin manifest», comunicato dal committente il 10 dicembre 2026, al caricamento di uno zip della v.8.5.1 che conteneva `.claude-plugin/plugin.json`.
+- Nucleo e moduli da 01 a 16 della release v.8.5.2: ogni affermazione del manuale sulle regole deriva da quei testi.
 
 **Che cosa è stato verificato.** I numeri del manuale (caratteri del nucleo, pesi dei moduli, profili di caricamento) sono ricavati dai file della release nel momento della costruzione. Le verifiche automatiche della release controllano i file: presenza di ogni regola, coerenza delle versioni, tabella dei pesi, limite del nucleo, assenza di perdite rispetto alle versioni storiche.
 
-**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: della versione 8.5.1 compilata sono stati verificati la versione dichiarata e l'identità della pagina interna con il file `01_configuratore-istruzioni.html`, non il funzionamento su un dispositivo; il funzionamento della 3.3.8 risulta dalla sola comunicazione del committente dell'8 dicembre 2026. Il caricamento del modulo 17 alla condizione prevista: la prova 7 della sezione 14 non è stata eseguita.
+**Che cosa non è stato verificato.** Il comportamento dell'assistente in un progetto reale: le prove della sezione 14 non sono state eseguite da chi ha costruito la release. Il rapporto di 3,0 caratteri per token: è un valore assunto. I nomi delle voci di menu della piattaforma: sono quelli rilevati alla data delle fonti e possono cambiare. L'app Android: della versione 8.5.2 compilata sono stati verificati la versione dichiarata e l'identità della pagina interna con il file `01_configuratore-istruzioni.html`, non il funzionamento su un dispositivo; il funzionamento della 3.3.8 risulta dalla sola comunicazione del committente dell'8 dicembre 2026. Il caricamento del modulo 17 alla condizione prevista: la prova 7 della sezione 14 non è stata eseguita.
 
-**Validità.** Il manuale descrive la release v.8.5.1 del 9 dicembre 2026, in cui skill, nucleo, configuratore e app portano lo stesso numero 8.5.1. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.
+**Validità.** Il manuale descrive la release v.8.5.2 del 10 dicembre 2026, in cui skill, nucleo, configuratore e app portano lo stesso numero 8.5.2. Va riletto a ogni nuova release e ogni volta che la piattaforma modifica il limite delle istruzioni o il modo di caricare le skill.

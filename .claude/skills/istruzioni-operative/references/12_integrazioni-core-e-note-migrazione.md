@@ -1,4 +1,4 @@
-<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.5.1. Data: 9 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
+<!-- Titolo: Integrazioni dal corpus core v.6.4 e note di migrazione. Versione: 8.5.2. Data: 10 dicembre 2026. Autori: utente (testo delle regole), assistente Claude (divisione in moduli). Hash: vedi MANIFEST.md della release. Classificazione: PUBBLICO, per pubblicazione disposta dall'utente il 4 dicembre 2026. Origine: corpus core v.6.4 (SHA-256 12903269323335da817b1e6b06e085429e073726369b4cd69c49665d0a6ac278), testo riprodotto senza modifiche. -->
 
 ## Pacchetto P3 nella formulazione del corpus core v.6.4
 
@@ -63,3 +63,7 @@ La v.8.5 non cambia il testo di alcuna regola né la collocazione del dettaglio.
 ## Nota di migrazione v.8.5 → v.8.5.1
 
 La v.8.5.1 non cambia il testo di alcuna regola né la collocazione del dettaglio. Dà alla skill, al nucleo, al configuratore e all'app Android lo stesso numero di versione, quello del corpus: il configuratore e l'app passano da 3.3.8 a 8.5.1. La skill esce in una sola confezione, uguale per il catalogo, per il repository e per l'account: contiene anche il file `IDENTITA.md`, con la riga d'identità della copia, e il file `.claude-plugin/plugin.json`, che serve all'aggiornamento automatico da GitHub. L'intestazione di `SKILL.md` dichiara licenza e versione. Nel nucleo, in CAR.3, il rinvio «(file `VERSION`)» diventa «(`VERSION`)» per restare entro 16.000 caratteri. Chi ha installato la v.8.5 sostituisce l'intera cartella della skill e il nucleo del progetto. Decisioni dell'utente del 9 dicembre 2026.
+
+## Nota di migrazione v.8.5.1 → v.8.5.2
+
+La v.8.5.2 non cambia il testo di alcuna regola né la collocazione del dettaglio. Corregge la confezione per l'account: claude.ai rifiuta una skill che contiene il file `.claude-plugin/plugin.json`, quindi non lo contengono più lo zip della skill, quello della cartella `dist/` del repository e la skill incorporata nel configuratore e nell'app. Il file resta nella cartella della skill del repository, dove serve al plugin di Claude Code e all'aggiornamento automatico. Il configuratore e l'app passano a 8.5.2. Il manuale indica anche che nelle impostazioni dell'account l'esecuzione del codice deve essere attiva. Chi ha installato la v.8.5.1 sostituisce l'intera cartella della skill e il nucleo del progetto. Decisione dell'utente del 10 dicembre 2026.

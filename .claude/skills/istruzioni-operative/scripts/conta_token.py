@@ -16,7 +16,7 @@ Due metodi, sempre dichiarati nell'uscita:
 Esempi:
   python conta_token.py                          preventivo dei soli moduli base
   python conta_token.py --moduli 08 --prompt richiesta.txt
-  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.5.1.md
+  python conta_token.py --pacchetto --livello L3 --nucleo 02_istruzioni-progetto-v8.5.2.md
   python conta_token.py --tutti --json
   python conta_token.py --tabella                tabella dei pesi in Markdown (per SKILL.md)
 
